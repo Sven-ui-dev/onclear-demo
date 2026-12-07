@@ -33,7 +33,7 @@ def _daten(obj) -> dict:
 def extraktor(provider, modell, prompts_dir, blocks: list[dict]) -> tuple[dict, str]:
     pv, system = lade_prompt(prompts_dir, "extraktor")
     msg = [{"type": "text", "text": f"{DATEN_START}\nWerbemittel:"}] + blocks + [{"type": "text", "text": DATEN_ENDE}]
-    return provider.call("extraktor", pv, system, msg, schema.EXTRAKTOR, modell, max_tokens=4000), pv
+    return provider.call("extraktor", pv, system, msg, schema.EXTRAKTOR, modell, max_tokens=8000), pv
 
 
 def rechercheur(provider, modell, prompts_dir, aussagen: list[Aussage], katalog: Katalog) -> tuple[dict, str]:
@@ -42,7 +42,7 @@ def rechercheur(provider, modell, prompts_dir, aussagen: list[Aussage], katalog:
         "aussagen": [{"id": a.id, "text": a.text} for a in aussagen],
         "wertungsregeln": [{"id": r.id, "titel": r.titel, "pruefauftrag": r.pruefauftrag} for r in katalog.wertung],
     }
-    return provider.call("rechercheur", pv, system, [_daten(payload)], schema.ZUORDNUNG, modell, max_tokens=1500), pv
+    return provider.call("rechercheur", pv, system, [_daten(payload)], schema.ZUORDNUNG, modell, max_tokens=3000), pv
 
 
 def gutachter(provider, modell, prompts_dir, aussage: Aussage, produktkategorie: str,
@@ -61,14 +61,14 @@ def gutachter(provider, modell, prompts_dir, aussage: Aussage, produktkategorie:
                "produktkategorie": produktkategorie, "regeln": regel_daten}
     if veto:
         payload["einwand_red_team"] = veto
-    return provider.call("gutachter", pv, system, [_daten(payload)], schema.GUTACHTEN, modell, max_tokens=2500), pv
+    return provider.call("gutachter", pv, system, [_daten(payload)], schema.GUTACHTEN, modell, max_tokens=4000), pv
 
 
 def redteam(provider, modell, prompts_dir, eintraege: list[dict], katalog: Katalog, merkmale: dict) -> tuple[dict, str]:
     pv, system = lade_prompt(prompts_dir, "redteam")
     payload = {"produktkategorie": merkmale.get("produktkategorie", ""), "merkmale": merkmale, "aussagen": eintraege,
                "katalog": [{"id": r.id, "titel": r.titel, "typ": r.typ} for r in katalog.regeln]}
-    return provider.call("redteam", pv, system, [_daten(payload)], schema.REDTEAM, modell, max_tokens=2500), pv
+    return provider.call("redteam", pv, system, [_daten(payload)], schema.REDTEAM, modell, max_tokens=4000), pv
 
 
 def daten_aus_block(blocks: list[dict]) -> dict | None:

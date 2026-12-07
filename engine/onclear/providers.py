@@ -113,8 +113,22 @@ def _post_json(url: str, headers: dict, payload: dict, timeout: int = 120, retri
     raise last or ProviderError("unbekannter Fehler")
 
 
+MAX_TOKENS_OBERGRENZE = 16000
+
+
+def mit_standardwerten(data, schema: dict):
+    """Ergänzt fehlende Felder der obersten Ebene, für die das Schema einen Standardwert festlegt
+    (z. B. leere Liste bei 'auffaelligkeiten'). Andere Lücken bleiben Fehler."""
+    if isinstance(data, dict):
+        for key, sub in schema.get("properties", {}).items():
+            if key not in data and "default" in sub:
+                data[key] = json.loads(json.dumps(sub["default"]))
+    return data
+
+
 class Provider:
     name = "base"
+    letzter_stop: str | None = None
 
     def __init__(self, ledger: Ledger):
         self.ledger = ledger
@@ -124,19 +138,31 @@ class Provider:
              schema: dict, model: str, max_tokens: int = 4000) -> dict:
         """Führt einen Aufruf aus, prüft das Schema und wiederholt einmal bei ungültiger Ausgabe."""
         last_err: Exception | None = None
+        hint: str | None = None
         for attempt in range(2):
             self.ledger.reserve()
             t0 = time.time()
-            data, usage = self._raw(rolle, system, blocks, schema, model, max_tokens,
-                                    hint=str(last_err) if last_err else None)
+            self.letzter_stop = None
+            data, usage = self._raw(rolle, system, blocks, schema, model, max_tokens, hint=hint)
             rec = self.ledger.add(rolle, self.name, model, prompt_version, usage, int((time.time() - t0) * 1000))
+            abgeschnitten = self.letzter_stop in ("max_tokens", "length")
+            data = mit_standardwerten(data, schema)
             try:
                 validate(data, schema)
+                if abgeschnitten:
+                    # formal gültig, aber mitten im Text abgebrochen: nicht verwenden
+                    raise SchemaError("$: Antwort wurde an der Längengrenze abgeschnitten")
                 if self.hook:
                     self.hook(rolle, model, prompt_version, system, blocks, data, rec)
                 return data
             except SchemaError as e:
                 last_err = e
+                if abgeschnitten:
+                    max_tokens = min(max_tokens * 2, MAX_TOKENS_OBERGRENZE)
+                    hint = ("Die letzte Antwort war zu lang und wurde abgeschnitten. Antworte knapper: "
+                            "kurze Formulierungen, keine Wiederholungen, nur prüfrelevante Inhalte.")
+                else:
+                    hint = f"Die letzte Antwort war ungültig ({e}). Antworte exakt nach Schema."
         raise ProviderError(f"Ungültige Ausgabe der Rolle {rolle}: {last_err}")
 
     def _raw(self, rolle, system, blocks, schema, model, max_tokens, hint=None) -> tuple[dict, Usage]:
@@ -188,7 +214,7 @@ class AnthropicProvider(Provider):
     def _raw(self, rolle, system, blocks, schema, model, max_tokens, hint=None):
         content = self._content(blocks)
         if hint:
-            content.append({"type": "text", "text": f"Die letzte Antwort war ungültig ({hint}). Antworte exakt nach Schema."})
+            content.append({"type": "text", "text": hint})
         headers = {"x-api-key": self.api_key, "anthropic-version": "2023-06-01"}
         resp = None
         for _ in range(3):
@@ -205,6 +231,7 @@ class AnthropicProvider(Provider):
                     self.temperatur = False     # Modell erlaubt keine feste Temperatur
                     continue
                 raise
+        self.letzter_stop = resp.get("stop_reason")
         data = None
         texte = []
         for block in resp.get("content", []):
@@ -252,7 +279,7 @@ class OpenAICompatProvider(Provider):
         sys_text = (system + "\n\nAntworte ausschließlich mit einem JSON-Objekt nach diesem JSON-Schema:\n"
                     + json.dumps(schema, ensure_ascii=False))
         if hint:
-            parts.append({"type": "text", "text": f"Die letzte Antwort war ungültig ({hint}). Antworte exakt nach Schema."})
+            parts.append({"type": "text", "text": hint})
         payload = {
             "model": model,
             "max_tokens": max_tokens,
@@ -262,6 +289,7 @@ class OpenAICompatProvider(Provider):
         }
         resp = _post_json(f"{self.base}/chat/completions", {"authorization": f"Bearer {self.api_key}"}, payload)
         try:
+            self.letzter_stop = resp["choices"][0].get("finish_reason")
             text = resp["choices"][0]["message"]["content"]
             data = json.loads(text)
         except (KeyError, IndexError, json.JSONDecodeError) as e:

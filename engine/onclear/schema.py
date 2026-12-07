@@ -108,6 +108,7 @@ EXTRAKTOR = {
         },
         "auffaelligkeiten": {
             "type": "array",
+            "default": [],
             "items": {
                 "type": "object",
                 "required": ["art", "beschreibung"],
