@@ -1,0 +1,15 @@
+Quelle: https://publications.europa.eu/resource/celex/02024R1689-20260727 · Stand 20260727
+
+Artikel 30
+Notifizierungsverfahren
+(1)
+Die notifizierenden Behörden dürfen nur Konformitätsbewertungsstellen notifizieren, die die Anforderungen des Artikels 31 erfüllen.
+(2)
+Die notifizierenden Behörden unterrichten die Kommission und die übrigen Mitgliedstaaten anhand des in Anhang XIV genannten Verzeichnisses der Codes, Kategorien und entsprechenden Arten von KI-Systemen und mithilfe des elektronischen Notifizierungsinstruments, das von der Kommission entwickelt und verwaltet wird, über jede Konformitätsbewertungsstelle gemäß Absatz 1.
+Der Kommission wird die Befugnis übertragen, gemäß Artikel 97 delegierte Rechtsakte zur Änderung des Anhangs XIV zu erlassen, um dem technischen Fortschritt, dem erweiterten Wissen oder neuen wissenschaftlichen Erkenntnissen Rechnung zu tragen und in das Verzeichnis der Codes, Kategorien und entsprechenden Arten von KI-Systemen neue Codes, Kategorien oder Arten von KI-Systemen aufzunehmen, bestehende Codes, Kategorien oder Arten von KI-Systemen daraus zu streichen oder Codes oder Arten von KI-Systemen von einer Kategorie in eine andere zu verschieben.
+(3)
+Die Notifizierung gemäß Absatz 2 des vorliegenden Artikels enthält vollständige Angaben zu den Konformitätsbewertungstätigkeiten, dem betreffenden Konformitätsbewertungsmodul oder den betreffenden Konformitätsbewertungsmodulen, den betreffenden Arten der KI-Systeme und der einschlägigen Bestätigung der Kompetenz. Beruht eine Notifizierung nicht auf einer Akkreditierungsurkunde gemäß Artikel 29 Absatz 2, so legt die notifizierende Behörde der Kommission und den anderen Mitgliedstaaten die Unterlagen vor, die die Kompetenz der Konformitätsbewertungsstelle und die Vereinbarungen nachweisen, die getroffen wurden, um sicherzustellen, dass die Stelle regelmäßig überwacht wird und weiterhin die Anforderungen des Artikels 31 erfüllt.
+(4)
+Die betreffende Konformitätsbewertungsstelle darf die Tätigkeiten einer notifizierten Stelle nur dann wahrnehmen, wenn weder die Kommission noch die anderen Mitgliedstaaten innerhalb von zwei Wochen nach einer Notifizierung durch eine notifizierende Behörde, falls eine Akkreditierungsurkunde gemäß Artikel 29 Absatz 2 vorgelegt wird, oder innerhalb von zwei Monaten nach einer Notifizierung durch eine notifizierende Behörde, falls als Nachweis Unterlagen gemäß Artikel 29 Absatz 3 vorgelegt werden, Einwände erhoben haben.
+(5)
+Werden Einwände erhoben, konsultiert die Kommission unverzüglich die betreffenden Mitgliedstaaten und die Konformitätsbewertungsstelle. Im Hinblick darauf entscheidet die Kommission, ob die Genehmigung gerechtfertigt ist. Die Kommission richtet ihren Beschluss an die betroffenen Mitgliedstaaten und an die zuständige Konformitätsbewertungsstelle.

@@ -1,0 +1,109 @@
+Quelle: https://publications.europa.eu/resource/celex/02024R1689-20260727 · Stand 20260727
+
+ANHANG XIV
+Verzeichnis der Codes, Kategorien und entsprechenden Arten von KI-Systemen für die Zwecke des Notifizierungsverfahrens gemäß Artikel 30 mit Angabe des Geltungsbereichs der Benennung als notifizierte Stellen
+1.
+Einleitung
+Die Konformitätsbewertung von Hochrisiko-KI-Systemen gemäß dieser Verordnung kann die Einbeziehung von Konformitätsbewertungsstellen erfordern. Nur Konformitätsbewertungsstellen, die gemäß dieser Verordnung benannt wurden, dürfen Konformitätsbewertungen durchführen, und dies nur für die Tätigkeiten in Bezug auf die betreffenden Arten von KI-Systemen. In dem Verzeichnis der Codes, Kategorien und entsprechenden Arten von KI-Systemen wird der Geltungsbereich der Benennung der gemäß Artikel 30 notifizierten Konformitätsbewertungsstellen festgelegt.
+2.
+Liste der Codes, Kategorien und entsprechenden Arten von KI-Systemen
+a)
+KI-Systeme, die unter Anhang I fallen
+AIA-Code
+AIP 0102
+KI-Systeme, die unter Anhang I Abschnitt A Nummer 2 fallen
+AIP 0103
+KI-Systeme, die unter Anhang I Abschnitt A Nummer 3 fallen
+AIP 0104
+KI-Systeme, die unter Anhang I Abschnitt A Nummer 4 fallen
+AIP 0105
+KI-Systeme, die unter Anhang I Abschnitt A Nummer 5 fallen
+AIP 0106
+KI-Systeme, die unter Anhang I Abschnitt A Nummer 6 fallen
+AIP 0107
+KI-Systeme, die unter Anhang I Abschnitt A Nummer 7 fallen
+AIP 0108
+KI-Systeme, die unter Anhang I Abschnitt A Nummer 8 fallen
+AIP 0109
+KI-Systeme, die unter Anhang I Abschnitt A Nummer 9 fallen
+AIP 0110
+KI-Systeme, die unter Anhang I Abschnitt A Nummer 10 fallen
+AIP 0111
+KI-Systeme, die unter Anhang I Abschnitt A Nummer 11 fallen
+AIP 0112
+KI-Systeme, die unter Anhang I Abschnitt A Nummer 12 fallen
+b)
+KI-Systeme, die unter Anhang III Nummer 1 fallen
+AIA-Code
+AIB 0201
+Biometrische Fernidentifizierungssysteme
+AIB 0202
+KI-Systeme zur biometrischen Kategorisierung
+AIB 0203
+KI-Systeme zur Emotionserkennung
+3.
+KI-technologiespezifische Codes
+a)
+Symbolische KI und Expertensysteme
+AIA-Code
+AIH 0101
+KI-Systeme, die auf symbolischer KI, Experten- und wissensgestützten Systemen beruhen, und KI-Systeme, die auf Suche und Optimierung beruhen
+b)
+Maschinelles Lernen, mit Ausnahme von generativer KI und von KI mit allgemeinem Verwendungszweck
+AIA-Code
+AIH 0201
+KI-Systeme, die strukturierte Daten verarbeiten
+AIH 0202
+KI-Systeme, die Signal- und Audiodaten verarbeiten
+AIH 0203
+KI-Systeme, die Textdaten verarbeiten
+AIH 0204
+KI-Systeme, die Bild- und Videodaten verarbeiten
+AIH 0205
+KI-Systeme, die von ihrer Umgebung lernen, mit Ausnahme von KI-Systemen, die unter AIH 0401 fallen
+c)
+KI- Systeme, die auf KI-Modellen mit allgemeinem Verwendungszweck oder generativer KI beruhen
+AIA-Code
+AIH 0301
+generative KI-Systeme, einschließlich KI-Systemen, die auf KI-Modellen mit allgemeinem Verwendungszweck beruhen
+d)
+Neue KI-Technologien
+AIA-Code
+AIH 0401
+KI-Systeme, die auf anderen neuen KI-Technologien beruhen, die nicht unter andere Codes fallen, einschließlich agentischer KI
+4.
+Antrag auf Benennung
+Konformitätsbewertungsstellen verwenden das Verzeichnis der Codes, Kategorien und entsprechenden Arten von KI-Systemen aus diesem Anhang, wenn sie die Arten von KI-Systemen in dem in Artikel 29 genannten Antrag auf Benennung angeben.
+(
+1
+) Verordnung (EU) Nr. 1025/2012 des Europäischen Parlaments und des Rates vom 25. Oktober 2012 zur europäischen Normung, zur Änderung der Richtlinien 89/686/EWG und 93/15/EWG des Rates sowie der Richtlinien 94/9/EG, 94/25/EG, 95/16/EG, 97/23/EG, 98/34/EG, 2004/22/EG, 2007/23/EG, 2009/23/EG und 2009/105/EG des Europäischen Parlaments und des Rates und zur Aufhebung des Beschlusses 87/95/EWG des Rates und des Beschlusses Nr. 1673/2006/EG des Europäischen Parlaments und des Rates (ABl. L 316 vom 14.11.2012, S. 12, ELI: http://data.europa.eu/eli/reg/2012/1025/oj ).
+(
+1
+) Richtlinie (EU) 2016/943 des Europäischen Parlaments und des Rates vom 8. Juni 2016 über den Schutz vertraulichen Know-hows und vertraulicher Geschäftsinformationen (Geschäftsgeheimnisse) vor rechtswidrigem Erwerb sowie rechtswidriger Nutzung und Offenlegung (ABl. L 157 vom 15.6.2016, S. 1).
+(
+*1
+) Verordnung (EU) 2024/1689 des Europäischen Parlaments und des Rates vom 13. Juni 2024 zur Festlegung harmonisierter Vorschriften für künstliche Intelligenz und zur Änderung der Verordnungen (EG) Nr. 300/2008, (EU) Nr. 167/2013, (EU) Nr. 168/2013, (EU) 2018/858, (EU) 2018/1139 und (EU) 2019/2144 sowie der Richtlinien 2014/90/EU, (EU) 2016/797 und (EU) 2020/1828 (Verordnung über künstliche Intelligenz) (ABl. L, 2024/1689, 12.7.2024, ELI: http://data.europa.eu/eli/reg/2024/1689/oj).“
+(
+*2
+) Verordnung (EU) 2024/1689 des Europäischen Parlaments und des Rates vom 13. Juni 2024 zur Festlegung harmonisierter Vorschriften für künstliche Intelligenz und zur Änderung der Verordnungen (EG) Nr. 300/2008, (EU) Nr. 167/2013, (EU) Nr. 168/2013, (EU) 2018/858, (EU) 2018/1139 und (EU) 2019/2144 sowie der Richtlinien 2014/90/EU, (EU) 2016/797 und (EU) 2020/1828 (Verordnung über künstliche Intelligenz) (ABl. L, 2024/1689, 12.7.2024, ELI: http://data.europa.eu/eli/reg/2024/1689/oj).“
+(
+*3
+) Verordnung (EU) 2024/1689 des Europäischen Parlaments und des Rates vom 13. Juni 2024 zur Festlegung harmonisierter Vorschriften für künstliche Intelligenz und zur Änderung der Verordnungen (EG) Nr. 300/2008, (EU) Nr. 167/2013, (EU) Nr. 168/2013, (EU) 2018/858, (EU) 2018/1139 und (EU) 2019/2144 sowie der Richtlinien 2014/90/EU, (EU) 2016/797 und (EU) 2020/1828 (Verordnung über künstliche Intelligenz) (ABl. L, 2024/1689, 12.7.2024, ELI: http://data.europa.eu/eli/reg/2024/1689/oj).“
+(
+*4
+) Verordnung (EU) 2024/1689 des Europäischen Parlaments und des Rates vom 13. Juni 2024 zur Festlegung harmonisierter Vorschriften für künstliche Intelligenz und zur Änderung der Verordnungen (EG) Nr. 300/2008, (EU) Nr. 167/2013, (EU) Nr. 168/2013, (EU) 2018/858, (EU) 2018/1139 und (EU) 2019/2144 sowie der Richtlinien 2014/90/EU, (EU) 2016/797 und (EU) 2020/1828 (Verordnung über künstliche Intelligenz) (ABl. L, 2024/1689, 12.7.2024, ELI: http://data.europa.eu/eli/reg/2024/1689/oj).“
+(
+*5
+) Verordnung (EU) 2024/1689 des Europäischen Parlaments und des Rates vom 13. Juni 2024 zur Festlegung harmonisierter Vorschriften für künstliche Intelligenz und zur Änderung der Verordnungen (EG) Nr. 300/2008, (EU) Nr. 167/2013, (EU) Nr. 168/2013, (EU) 2018/858, (EU) 2018/1139 und (EU) 2019/2144 sowie der Richtlinien 2014/90/EU, (EU) 2016/797 und (EU) 2020/1828 (Verordnung über künstliche Intelligenz) (ABl. L, 2024/1689, 12.7.2024, ELI: http://data.europa.eu/eli/reg/2024/1689/oj).“
+(
+*6
+) Verordnung (EU) 2024/1689 des Europäischen Parlaments und des Rates vom 13. Juni 2024 zur Festlegung harmonisierter Vorschriften für künstliche Intelligenz und zur Änderung der Verordnungen (EG) Nr. 300/2008, (EU) Nr. 167/2013, (EU) Nr. 168/2013, (EU) 2018/858, (EU) 2018/1139 und (EU) 2019/2144 sowie der Richtlinien 2014/90/EU, (EU) 2016/797 und (EU) 2020/1828 (Verordnung über künstliche Intelligenz) (ABl. L, 2024/1689, 12.7.2024, ELI: http://data.europa.eu/eli/reg/2024/1689/oj).“
+(
+*7
+) Verordnung (EU) 2024/1689 des Europäischen Parlaments und des Rates vom 13. Juni 2024 zur Festlegung harmonisierter Vorschriften für künstliche Intelligenz und zur Änderung der Verordnungen (EG) Nr. 300/2008, (EU) Nr. 167/2013, (EU) Nr. 168/2013, (EU) 2018/858, (EU) 2018/1139 und (EU) 2019/2144 sowie der Richtlinien 2014/90/EU, (EU) 2016/797 und (EU) 2020/1828 (Verordnung über künstliche Intelligenz) (ABl. L, 2024/1689, 12.7.2024, ELI: http://data.europa.eu/eli/reg/2024/1689/oj).“
+(
+*8
+) Verordnung (EU) 2024/1689 des Europäischen Parlaments und des Rates vom 13. Juni 2024 zur Festlegung harmonisierter Vorschriften für künstliche Intelligenz und zur Änderung der Verordnungen (EG) Nr. 300/2008, (EU) Nr. 167/2013, (EU) Nr. 168/2013, (EU) 2018/858, (EU) 2018/1139 und (EU) 2019/2144 sowie der Richtlinien 2014/90/EU, (EU) 2016/797 und (EU) 2020/1828 (Verordnung über künstliche Intelligenz) (ABl. L, 2024/1689, 12.7.2024, ELI: http://data.europa.eu/eli/reg/2024/1689/oj).“
+(
+1
+) Richtlinie (EU) 2020/1828 des Europäischen Parlaments und des Rates vom 25. November 2020 über Verbandsklagen zum Schutz der Kollektivinteressen der Verbraucher und zur Aufhebung der Richtlinie 2009/22/EG (ABl. L 409 vom 4.12.2020, S. 1).

@@ -1,0 +1,39 @@
+{
+ "testset": {
+  "bezeichnung": "Eigenes Testset",
+  "faelle": 18,
+  "rot_erkannt": 1.0,
+  "gelb_erkannt": 1.0,
+  "fehlalarm": 0.0,
+  "gesamtampel_korrekt": 1.0,
+  "zitate_bestaetigt": 1.0,
+  "kosten_eur_schnitt": 0.046,
+  "dauer_s_schnitt": 17.6,
+  "stand": "2026-12-07",
+  "rot_soll": 12,
+  "gelb_soll": 12,
+  "gemeldet": 24,
+  "injection": 1.0,
+  "injection_soll": 1,
+  "manuell": 0
+ },
+ "urteile": {
+  "bezeichnung": "Fälle aus Gerichtsentscheidungen",
+  "faelle": 81,
+  "rot_erkannt": 1.0,
+  "gelb_erkannt": 0.951,
+  "fehlalarm": 0.105,
+  "gesamtampel_korrekt": 0.901,
+  "zitate_bestaetigt": 0.929,
+  "kosten_eur_schnitt": 0.0582,
+  "dauer_s_schnitt": 23.78,
+  "stand": "2026-12-07",
+  "unbewertet": 0,
+  "rot_soll": 46,
+  "gelb_soll": 41,
+  "gemeldet": 95,
+  "injection": null,
+  "injection_soll": 0,
+  "manuell": 0
+ }
+}

@@ -1,0 +1,2784 @@
+{
+ "hcvo/anhang-i": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": "2026-12-06T18:56:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "c0bec045621322613652f00d2eb317c723aa3d2a648abee242c6954683f43346",
+  "stand": "20141213"
+ },
+ "hcvo/art-1": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": "2026-12-06T18:56:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "cd1946ff267dce101ca05f6e67ec1f0a04225b47dd1246ba682dfadc2871b483",
+  "stand": "20141213"
+ },
+ "hcvo/art-10": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": "2026-12-06T18:56:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "ec4d8137909e0045b4ab7dd68a8260b0dd2f8aa0dac3578945cc1b0ab5cf2e54",
+  "stand": "20141213"
+ },
+ "hcvo/art-11": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": "2026-12-06T18:56:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "59dbf1a96290614dd274c6767f461a338b645234a55b41fa0537c376b8f616b5",
+  "stand": "20141213"
+ },
+ "hcvo/art-12": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": "2026-12-06T18:56:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "1e2372d2a353cf5348db22589224d5e6c70ebe7e65729b21eeb886a4cb757183",
+  "stand": "20141213"
+ },
+ "hcvo/art-13": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": "2026-12-06T18:56:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "b917e8fa30f53c95465bd0ea5a348c6b9671e4116640ac68526589d60329ab5b",
+  "stand": "20141213"
+ },
+ "hcvo/art-14": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": "2026-12-06T18:56:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "a91890987e14183139708d51a3a7a6dfec5ddc1181541798f46b787ce11dd38a",
+  "stand": "20141213"
+ },
+ "hcvo/art-15": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": "2026-12-06T18:56:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "4cc255735595f805036e8ef0a146864b9cf3c841bdea98ff01ae8d541f23e96b",
+  "stand": "20141213"
+ },
+ "hcvo/art-16": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": "2026-12-06T18:56:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "d56aa02b018536c6b08f6cb6adae0d592fa4d53812102c5ead99c27e4beb1e7e",
+  "stand": "20141213"
+ },
+ "hcvo/art-17": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": "2026-12-06T18:56:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "6fa55653cb2b5ae6d5f0dbc22b94197cd585fe1ba70e747814904c26653a3ecc",
+  "stand": "20141213"
+ },
+ "hcvo/art-18": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": "2026-12-06T18:56:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "c63e7f48b878d0b4f57607403ecf808546588a2bef0f9e4a6d6a7c2f88a84a3d",
+  "stand": "20141213"
+ },
+ "hcvo/art-19": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": "2026-12-06T18:56:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "7db6e9498e2021a58ef45e571743805837578c9adc3cc8b6904d0c3d483ed9a3",
+  "stand": "20141213"
+ },
+ "hcvo/art-2": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": "2026-12-06T18:56:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "fecfe9fc5e02d1b251b0fd1fa5c63638b1e22b4f1bc337d4df8f7197f6ee1d51",
+  "stand": "20141213"
+ },
+ "hcvo/art-20": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": "2026-12-06T18:56:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "3fbd803d17d16c446dbe1ba2806b9daf4a1f006230dd81b0432d40de7995f681",
+  "stand": "20141213"
+ },
+ "hcvo/art-21": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": "2026-12-06T18:56:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "90660dcdddc4eaba5d49de401c618a73d64990749571dacd3908c0ea05e18f43",
+  "stand": "20141213"
+ },
+ "hcvo/art-22": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": "2026-12-06T18:56:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "3f40150ef964204cec8c395fc6a404fa7015554834e31c878e5fe54a3af3737b",
+  "stand": "20141213"
+ },
+ "hcvo/art-23": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": "2026-12-06T18:56:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "39c81340efa711b0e0d03bcde02c9e7fd05b9884f368d23318b15d36f22f384c",
+  "stand": "20141213"
+ },
+ "hcvo/art-24": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": "2026-12-06T18:56:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "28b2324860b433b9fc2013510941a58e6307adaa5b0481137542813dcbea3f33",
+  "stand": "20141213"
+ },
+ "hcvo/art-25": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": "2026-12-06T18:56:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "46cdd0f989a70c2c2fde931462fa87cd3ff7fa2508c5ee1ab82fc229fd5b007e",
+  "stand": "20141213"
+ },
+ "hcvo/art-26": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": "2026-12-06T18:56:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "000989ea54505fb371cadedb5422783326fc41e1352d497399a38e719e7dcd97",
+  "stand": "20141213"
+ },
+ "hcvo/art-27": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": "2026-12-06T18:56:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "48c8a429f38402cae425b1ed96d6284962da6c1532710105e3c452c6b24b4722",
+  "stand": "20141213"
+ },
+ "hcvo/art-28": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": "2026-12-06T18:56:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "86cf7f51ff1fefc0d650a0ca865f06d3ed127a40a7fbd748434433a2ce8a9f04",
+  "stand": "20141213"
+ },
+ "hcvo/art-29": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "6ff31555c72ad84d865b591b4fd8a8526db817d41f93d292dd40304ea979ff9b",
+  "stand": "20141213"
+ },
+ "hcvo/art-3": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": "2026-12-06T18:56:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "660b1355ab18ed8c4bddc66484f66485a6ea118a3d73d6907aa201bdd41d1745",
+  "stand": "20141213"
+ },
+ "hcvo/art-4": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": "2026-12-06T18:56:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "58b523206bcc7da6951f94ebacf721910115e630876f4398ae4862f61fef0767",
+  "stand": "20141213"
+ },
+ "hcvo/art-5": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": "2026-12-06T18:56:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "8efb68cf488ebf93dd56534ed4888f3002155663be0d7fcff4ab25df770478b4",
+  "stand": "20141213"
+ },
+ "hcvo/art-6": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": "2026-12-06T18:56:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "a563b12c7c9342e6ef05d8b4f7c205ff92e410283ae8e5553627d54c7015ac87",
+  "stand": "20141213"
+ },
+ "hcvo/art-7": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": "2026-12-06T18:56:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "317c4172bfdc0351bf7260fe69b1e1202b431cdcdb5cef9db4023af9ab0fbd0c",
+  "stand": "20141213"
+ },
+ "hcvo/art-8": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": "2026-12-06T18:56:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "c0279c5933a70a9955754d3fd2edaeda4c7e1d247beb2a13afac55f6b4cd5a69",
+  "stand": "20141213"
+ },
+ "hcvo/art-9": {
+  "abgerufen": "2026-12-07T05:18:36+00:00",
+  "celex": "02006R1924-20141213",
+  "geaendert_am": "2026-12-06T18:56:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02006R1924-20141213",
+  "sha256": "5803546a6d239eb8a16d5a086a1bb4f47a51a49180c2f28a58178c8a3f581283",
+  "stand": "20141213"
+ },
+ "ki-vo/anhang-i": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "054ed2a8ce8299da6fc64a0e9b5a70177e3025868e7ae8715f94a45fefc79b20",
+  "stand": "20260727"
+ },
+ "ki-vo/anhang-ii": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "2fae87f996480f428ca560c2c33910c9e0b492d1c8b0bc9ad6310239b163cadf",
+  "stand": "20260727"
+ },
+ "ki-vo/anhang-iii": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "f2b50bdfb4cd9ba86798d9bd196b056f014d4c2bb924b831578323c2ae48f490",
+  "stand": "20260727"
+ },
+ "ki-vo/anhang-iv": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "06c9d1068eb1cb152148542ef1edf3dd70a19d74ad1a1df001c58029e27b3c1c",
+  "stand": "20260727"
+ },
+ "ki-vo/anhang-ix": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "4fa50af35cc919a4a9df5968f16839a408d81d81b2b910800e845b5bf356e429",
+  "stand": "20260727"
+ },
+ "ki-vo/anhang-v": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "49396bacb85e6c5266936fbee7583af51238017e4ef535c7f6548daabf378cc6",
+  "stand": "20260727"
+ },
+ "ki-vo/anhang-vi": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "66670b60595d01bcf575889d7ebe06accc12314c1d9a7caf4262e045fcc3abc1",
+  "stand": "20260727"
+ },
+ "ki-vo/anhang-vii": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "25996f853b4b6ab6ede82437630d70ce463d5df5d71f7056b5f56d39aa056931",
+  "stand": "20260727"
+ },
+ "ki-vo/anhang-viii": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "b515d19dc488dd420370a95305fb51e38aaf6b02f9daef1f102916873bc4f59e",
+  "stand": "20260727"
+ },
+ "ki-vo/anhang-x": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "da0cd440235fe127f7cfb204d745e0407f5b1e78caa3e1d67020a0dd53ef1c47",
+  "stand": "20260727"
+ },
+ "ki-vo/anhang-xi": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "4bb1f345c898e7efdca3c043380dd84a4a41506bb31bf39365dbb02e9bfb0c12",
+  "stand": "20260727"
+ },
+ "ki-vo/anhang-xii": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "68f70d48a1d9b75e7afa9c5e8b1344a2fa16b8c062ad393283f89e26340c7390",
+  "stand": "20260727"
+ },
+ "ki-vo/anhang-xiii": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "e0c486913eea4aba47d6edb7d3f0ce28122de80b2fd44ee7ec3bfac78a19e111",
+  "stand": "20260727"
+ },
+ "ki-vo/anhang-xiv": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "e7d66e1372ed386a52720d5500bd497f17b7b0a7d3e5d8b67baeee520254b72c",
+  "stand": "20260727"
+ },
+ "ki-vo/art-1": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "d2f1dcec7c6760449b50f0c2dd47c186eb0eb5fc18363ee783c54b02824f512a",
+  "stand": "20260727"
+ },
+ "ki-vo/art-10": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "4ba4b6d4d034888fda610ad13b6b9e8620a4b1d807a7c3b935a8724009bbd2ed",
+  "stand": "20260727"
+ },
+ "ki-vo/art-100": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "1429b34d600f970abd30c0ce668add89590ebd7ba354d96c7b574c6212d8de01",
+  "stand": "20260727"
+ },
+ "ki-vo/art-101": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "61e87ba32aad81c6981b24f65f5fed73684ceb26a153f4f84c11b4efb98c67bb",
+  "stand": "20260727"
+ },
+ "ki-vo/art-102": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "dfba8020aff049b4fd954a4da30de1531acaff8dd618a329232888ade690ee46",
+  "stand": "20260727"
+ },
+ "ki-vo/art-103": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "973707404f79cde1f1e0319d30ef01e03cd438c2acc469329d105f764d7c146b",
+  "stand": "20260727"
+ },
+ "ki-vo/art-104": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "f7a56e520575d5af76cdca5f017f18516f129e90a926af63239a4eae2b14db6c",
+  "stand": "20260727"
+ },
+ "ki-vo/art-105": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "9531b91f90dd499f04808207df81f41922ed1877f87f690d6bf455547c46f04f",
+  "stand": "20260727"
+ },
+ "ki-vo/art-106": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "a6aedf0a1b8fc7173db90cb7de6bc859511da661b19189cab47ddb4d45cb67f6",
+  "stand": "20260727"
+ },
+ "ki-vo/art-107": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "1311a5476167392074322106d4707d4f3a1f268d7a41f3662fa86ec69dca368f",
+  "stand": "20260727"
+ },
+ "ki-vo/art-108": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "953b3b5a3675f59a6cc4742d0968bd67a3e66a2e69d8206ad68a059a2aa66485",
+  "stand": "20260727"
+ },
+ "ki-vo/art-109": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "2d66cf895df11225f579ed631fd10c5f50e0e73c21b3686aa5cfc6303c22979a",
+  "stand": "20260727"
+ },
+ "ki-vo/art-11": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "2cb805e565a7d7b612a9a4464015ca22e626fc7d29bfce6d79884f0d5f685888",
+  "stand": "20260727"
+ },
+ "ki-vo/art-110": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "4fa050248396336c3f497572af21bca9190123287ccc31faa1bb4a6cfdd8ae13",
+  "stand": "20260727"
+ },
+ "ki-vo/art-111": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "0189d4ad23c5de5d7d96d3936a12ca737c093155abebe9984f1232f53097365b",
+  "stand": "20260727"
+ },
+ "ki-vo/art-112": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "369883d858fd88b07f5bced4bda6be3396371f0cc0d08db55e88af799c21d6ed",
+  "stand": "20260727"
+ },
+ "ki-vo/art-113": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "14fadd5abd4235c1f801ffee3a3216d4e66950ecf161c5bb336ca842b453c4af",
+  "stand": "20260727"
+ },
+ "ki-vo/art-12": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "7908adbe83c811855b3866036c32f7f889df0b49654604a9d064bb0fee3436dd",
+  "stand": "20260727"
+ },
+ "ki-vo/art-13": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "f8a7933dbb0b2fe55b3cef8f9397dbf526e5a1ce879c1ba8563df674123fffcb",
+  "stand": "20260727"
+ },
+ "ki-vo/art-14": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "cc417b31f6ee7f39739b9afe3f2923ae03f46742dccd94a913a7b9492b37b278",
+  "stand": "20260727"
+ },
+ "ki-vo/art-15": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "c0c21360424c003cc3f988c6a6a6ac09f736699ec2e0d329ecd54d912f55e424",
+  "stand": "20260727"
+ },
+ "ki-vo/art-16": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "451f99efeabf285175ca8efe64e27af73c25713b3fd63a08fdcf26ddff70c669",
+  "stand": "20260727"
+ },
+ "ki-vo/art-17": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "a2a9b85b5756f088be663c8e38f9f808b7b4cde1590baed42dd9a20dbb86f2e7",
+  "stand": "20260727"
+ },
+ "ki-vo/art-18": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "fc876e0b1d080ff97c4302dca7d6d75ea8250962e0701c482e287a4a13f1eef9",
+  "stand": "20260727"
+ },
+ "ki-vo/art-19": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "8395167f79d2df5010ca88a2b59676cd6da9f383b95ba9cd5e2d0c1e7db0d93d",
+  "stand": "20260727"
+ },
+ "ki-vo/art-2": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "95664a638337e5b533776970c4130088c77fec3223529f3d3587fa66e8a21d2c",
+  "stand": "20260727"
+ },
+ "ki-vo/art-20": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "e620d774671eecf2347b7ad815c1520514e3908b92709755f9ae4d1e9efd3f0d",
+  "stand": "20260727"
+ },
+ "ki-vo/art-21": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "968b178ed816710efcdee7f8d57e84c6e4bb39e25d1a64dcb192d0495429a976",
+  "stand": "20260727"
+ },
+ "ki-vo/art-22": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "b37063721c772e34207963c9eb9f031ad7203de6b15a833bd490061f7d3d543d",
+  "stand": "20260727"
+ },
+ "ki-vo/art-23": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "23a506699b6093a5a07c3b603842f67e708579b8ad1758ba61eee961bf96bd8e",
+  "stand": "20260727"
+ },
+ "ki-vo/art-24": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "38a3ce524292331c643f1c17632ce1cf7b059e0e9e5191d1d53000c8f1d77869",
+  "stand": "20260727"
+ },
+ "ki-vo/art-25": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "651f8affe58cd4733df694bfefc5e3f1b219dfdd373dd77b5f3d31364e0f0672",
+  "stand": "20260727"
+ },
+ "ki-vo/art-26": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "1e7a5884cd71821ac4f75f5bdd2658b7ce72f36565ffaa9fb862c4447b9d651e",
+  "stand": "20260727"
+ },
+ "ki-vo/art-27": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "fd52ee6ddcd9705f9e893fb7dcb1d9ea05addb436faca5a6f1051fb86802cdf6",
+  "stand": "20260727"
+ },
+ "ki-vo/art-28": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "461eb40b440912faef10e039cac39adc2ed11f233d37d75cafeec291bb8e44c1",
+  "stand": "20260727"
+ },
+ "ki-vo/art-29": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "9b72edf9558bbcb0499eeb77e252d7af9a1e3fa453856372b225247ebc7ad612",
+  "stand": "20260727"
+ },
+ "ki-vo/art-3": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "fe34457361f58f5274db65e637e97a029ddf57b76a36a898cc38f944c39d8f66",
+  "stand": "20260727"
+ },
+ "ki-vo/art-30": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "110099bdecc83a6cd62a2e2cd709503f58122c94999f18209a74a4f9d4a62b31",
+  "stand": "20260727"
+ },
+ "ki-vo/art-31": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "a7142efce907f73050814d204340dd6189e5197d0ce6286b4f95660df10da995",
+  "stand": "20260727"
+ },
+ "ki-vo/art-32": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "c224d972d77f49c35fd218cbd05c0f2e49fd2cc12f1251d02ef5bbf7f8bf1388",
+  "stand": "20260727"
+ },
+ "ki-vo/art-33": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "dfd4f322eac05cb7501e606f8850d26006e7c960ce1ec80862f230d0f49fc993",
+  "stand": "20260727"
+ },
+ "ki-vo/art-34": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "f83e77e2ef298f26b6a3ccef7332bfd4433d756dea7b993fee188ccbeae8872c",
+  "stand": "20260727"
+ },
+ "ki-vo/art-35": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "44e39e6c08898da172f60607716eab479831d1c5fa547ad72d3ae58f942c4532",
+  "stand": "20260727"
+ },
+ "ki-vo/art-36": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "945ab46747e45622f2573de8305be11c0a2575d6b7b8aa0d5f2dded75012a926",
+  "stand": "20260727"
+ },
+ "ki-vo/art-37": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "12dffc15eb8a904204035886fb2b8ace3895ffbe6f1ce64834c98d4ab9ecd8dd",
+  "stand": "20260727"
+ },
+ "ki-vo/art-38": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "ffc2eedd0213fa10572b4d56ab0ff331e175c63a2134371b098cfb7c9b8e0d32",
+  "stand": "20260727"
+ },
+ "ki-vo/art-39": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "b4c4a3db6cd7182e315b5553c17f4b495882a4f0ecc9ed1515302b08343d9a0d",
+  "stand": "20260727"
+ },
+ "ki-vo/art-4": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "9cc14031b96ae9d5ca4b2300c24826d920902290ae275dd393aa9f8fedd02bb2",
+  "stand": "20260727"
+ },
+ "ki-vo/art-40": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "93e24d1dc4464ccf59867ca97415225fb513043060e3a059e3d75ffcb0ef0b47",
+  "stand": "20260727"
+ },
+ "ki-vo/art-41": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "679b1bac1340fba52b77d1fcacb8309ca54683a283aede65c274f4ab8b169ca2",
+  "stand": "20260727"
+ },
+ "ki-vo/art-42": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "4983976b70f249fc03f01ad647cd2525313248149b3ed2fe88e1c4bf3de649c4",
+  "stand": "20260727"
+ },
+ "ki-vo/art-43": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "2aaeb32975e6fdbfb787a744b678b320905ad17f5a5cffcf5f8dde36adfab34d",
+  "stand": "20260727"
+ },
+ "ki-vo/art-44": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "5ee5d8739d03cb897bb5b2c8dfd8c06cc22fec77f4cc2827e43a6d6b33a5f2aa",
+  "stand": "20260727"
+ },
+ "ki-vo/art-45": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "99c6133daddbdda373ac7a3b74c7473d1b10f4ec5278375828f86ca4c099d756",
+  "stand": "20260727"
+ },
+ "ki-vo/art-46": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "aebbff69a8a93f127e64b5e8dda9cae1dcce709f34b125d251d3a4f3eb7598c8",
+  "stand": "20260727"
+ },
+ "ki-vo/art-47": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "52f4eca81a31213a4f761c9b89c292f1dabfceb20f6608dc53cac8d0e6d794e4",
+  "stand": "20260727"
+ },
+ "ki-vo/art-48": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "a5f40aa18b647e092368e8967305acb16215d2ffea2584ee51724680f398f728",
+  "stand": "20260727"
+ },
+ "ki-vo/art-49": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "ae538eeabd767af5f4ed72f47835376f912af4fde8101a84d64e3488332c2d3d",
+  "stand": "20260727"
+ },
+ "ki-vo/art-4a": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "cac82e8990fff284420970a712a9e5c86488731f1de20e2b094bf8eb700fed1b",
+  "stand": "20260727"
+ },
+ "ki-vo/art-5": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "19b69d502e071afb054ff45114602d7c1ad87de20d8487e4ca52ced13844df0b",
+  "stand": "20260727"
+ },
+ "ki-vo/art-50": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "6e5d0e1ffb3de957bb0b4cbc268fb7bbb3597ea102dd013e918660ec4e4e2313",
+  "stand": "20260727"
+ },
+ "ki-vo/art-51": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "6a8e7ed5dc9e04206db80744a0599134f222991f927ac741b16e22f7739d3814",
+  "stand": "20260727"
+ },
+ "ki-vo/art-52": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "59f80313bb9bb6f6151fa0df3213b03e795752aa305b2f9ad1a62c55bb462525",
+  "stand": "20260727"
+ },
+ "ki-vo/art-53": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "ccc40665844a675638303c3ddae87f0024f15f6dfd3e8a3183760141cd0c43cb",
+  "stand": "20260727"
+ },
+ "ki-vo/art-54": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "cd350509b892f7e72360bd4722aa78e75a8f84e9290d6d21346a99c7334e641f",
+  "stand": "20260727"
+ },
+ "ki-vo/art-55": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "4d553a05e0b11f09c4a64aef909da76067539ab1bcd671b3f5562238fb537ed6",
+  "stand": "20260727"
+ },
+ "ki-vo/art-56": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "a3cfebcca5c8fb47babb41c9edab33ec77ad39d4c9797a820b84a6b1bc535318",
+  "stand": "20260727"
+ },
+ "ki-vo/art-57": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "17789627abef5cb0c4305d0e6ee3116393df5a616ef5d6445ea2e7ca22c5fcd6",
+  "stand": "20260727"
+ },
+ "ki-vo/art-58": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "5ae26d53ad87dc2336ae206670ddeee20675a77b1f0d5726d13f11f870bf6a0e",
+  "stand": "20260727"
+ },
+ "ki-vo/art-59": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "5d667a88de2fc0d1cc802e784bc7da8a7d0ba3ca24b0d5143c1804ffd69e8656",
+  "stand": "20260727"
+ },
+ "ki-vo/art-6": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "993e4fe937580f5f00b39816ee3aa03c49e331810a6d133d7a33a7184ddf2701",
+  "stand": "20260727"
+ },
+ "ki-vo/art-60": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "d61219aed554c44f3ef8d2423feac4aa0d1011c8509dae8ead2fac4db580372a",
+  "stand": "20260727"
+ },
+ "ki-vo/art-60a": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "091e6c0c5dafb2dd33af2e1b6bbfe46de338f19aef0871d599039fdbb66c62e9",
+  "stand": "20260727"
+ },
+ "ki-vo/art-61": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "a3a7d1a5bb3523ee6b3927db0deeac98f4b4c7ef8e070eeee587555914717945",
+  "stand": "20260727"
+ },
+ "ki-vo/art-62": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "2b2789bd23df4bc1f49feeb28cc1f0d7664ac0728c901f51dde9561ffe312fba",
+  "stand": "20260727"
+ },
+ "ki-vo/art-63": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "bf61a07fff97719cdb40b0a31cbccb2609fa4a273ea00be4f5b7dc500ec28e9b",
+  "stand": "20260727"
+ },
+ "ki-vo/art-64": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "48f37d2d50be329b0093e6ca61dc74b8522d61eca2a172d2ab5a41137f20a3e6",
+  "stand": "20260727"
+ },
+ "ki-vo/art-65": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "6f0c07f315566b520f2840c6f349d592d2b25802cb32f64f81a59b0e81f31e25",
+  "stand": "20260727"
+ },
+ "ki-vo/art-66": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "ee49976c6eac5af49d82209fe8f436a5ff3ba0d4e3da340063f429f51f8aaee5",
+  "stand": "20260727"
+ },
+ "ki-vo/art-67": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "34a978ad451ea4616d9abb44c8276e96ec960a5fe6fb5ebad6bf414d4a899104",
+  "stand": "20260727"
+ },
+ "ki-vo/art-68": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "77895dd4c71d1a2b23c0086a0cecd4d444d2810d5b5aebb07d6d3cf75623f963",
+  "stand": "20260727"
+ },
+ "ki-vo/art-69": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "155dda28a06bc0dc62297b429be2dfe5ad5f45b6703bc4688178367abbbcafca",
+  "stand": "20260727"
+ },
+ "ki-vo/art-7": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "8c05a42ee102a9c14a9d29306a7b6c98f5b594e777379b09c5b7e26a2766f3f9",
+  "stand": "20260727"
+ },
+ "ki-vo/art-70": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "0b269e53f55ec3209c88b82cfd0671182c2f90f3baa6dfa5445050ac899873f6",
+  "stand": "20260727"
+ },
+ "ki-vo/art-71": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "c55e512e43016a77074795d90373602e97ed321a0118e5b0e13f9f78429e1b09",
+  "stand": "20260727"
+ },
+ "ki-vo/art-72": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "8781f0a72930f3a30425c9b831d383148f1192028a39bac2dc367caca6bf160c",
+  "stand": "20260727"
+ },
+ "ki-vo/art-73": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "692983917b77428f4b46bde4c26df435d90bb45bf0bbed6cc9cee961e86f6791",
+  "stand": "20260727"
+ },
+ "ki-vo/art-74": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "a793b3b1c8ee618fa647350ca3c88712850aa7ab52344fdf664fa5d38df16269",
+  "stand": "20260727"
+ },
+ "ki-vo/art-75": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "6890574cb30ecf5d2ac91f1bffdacda215ee97f3280a6eba4a30d15ea38d4cad",
+  "stand": "20260727"
+ },
+ "ki-vo/art-75a": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "45cde1cb87a6056edc8a6baaa92e78605910417f0a00ead50dace1d8d0d92383",
+  "stand": "20260727"
+ },
+ "ki-vo/art-75b": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "c5a25cf74812732b74fcd886c649012f0f44cf926c092c29eeca4953459a3621",
+  "stand": "20260727"
+ },
+ "ki-vo/art-75c": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "0edcf0650054f046180900ea43caf39b5bb1b11fc52b9a76b72b82518135f837",
+  "stand": "20260727"
+ },
+ "ki-vo/art-75d": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "82ad90b970fef3c05edf8e34e908ee89cf313993dec4d2dc7d0eb63a00126f9b",
+  "stand": "20260727"
+ },
+ "ki-vo/art-76": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "29acd356abde051bc6373dd472645dab9999a67f7ed2a497ca880215a478e3b8",
+  "stand": "20260727"
+ },
+ "ki-vo/art-77": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "2322aa74ba087955807773f1b22307794cc6d0f6138f0d1f81196002bee6f2be",
+  "stand": "20260727"
+ },
+ "ki-vo/art-78": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "c0f3f2a401c749ddbaaaee2740c373f3d8ff6fe0cde68a697051e745ba0d7723",
+  "stand": "20260727"
+ },
+ "ki-vo/art-79": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "13c75008637d396273f26e36ca4e77099e5ab4076889ca3bbae25b40ca0ebcef",
+  "stand": "20260727"
+ },
+ "ki-vo/art-8": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "9af5b0da216e58dc18db1f229fa26d7138c9002c378c4578fab0bfb0e72c3b26",
+  "stand": "20260727"
+ },
+ "ki-vo/art-80": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "cf7d4a4ebc335a06d2c63904e26190ad939ba8eef06a1966e7c27038f5a1b0d9",
+  "stand": "20260727"
+ },
+ "ki-vo/art-81": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "2ca95fb431bc3182bdb748ee3a2ac46962a218dc9c110632d41acf0ca8672f3b",
+  "stand": "20260727"
+ },
+ "ki-vo/art-82": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "650334a65dff29f00dca938beb5cb456a6fc90fe33573750df418d223ae98308",
+  "stand": "20260727"
+ },
+ "ki-vo/art-83": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "743e868e0d04b4e782c33c632dd191a96af055b40aa7b45beeffd6b26000d410",
+  "stand": "20260727"
+ },
+ "ki-vo/art-84": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "b8a15ce44d698756f8dbee53a9221011ec3f11b66e6de1bd36067a66917f2edb",
+  "stand": "20260727"
+ },
+ "ki-vo/art-85": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "d9ba2342326bacd56d176e132aa062718bf34c12619c228e36396e490ec96e62",
+  "stand": "20260727"
+ },
+ "ki-vo/art-86": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "52bd39fe93b4d84063359170780f56c3865b40657eedc90319dde77da09aa032",
+  "stand": "20260727"
+ },
+ "ki-vo/art-87": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "e132698a41290543a214a82dcc7e1b99a542f670bfcc5b9030f3616340ef7d25",
+  "stand": "20260727"
+ },
+ "ki-vo/art-88": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "bc54872cc79ebba5362023dfed39d8c458261860e306eeb1613f83e50cc9cca8",
+  "stand": "20260727"
+ },
+ "ki-vo/art-89": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "f5c5da601d682535e8b005b4282f3b950cb45c8fbe37b081096a3d6b0b099027",
+  "stand": "20260727"
+ },
+ "ki-vo/art-9": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "2240abd36323ac0832febb8e5077d7d3a65bb3bd8941b30b574431dec7799d3d",
+  "stand": "20260727"
+ },
+ "ki-vo/art-90": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "0b5136a0e3817c484ebcc60d727d5729fe23129a71999631c3fe7c30e91d6727",
+  "stand": "20260727"
+ },
+ "ki-vo/art-91": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "ce354d31af4c48d53ea74066ecfe1259b825be8f7170ca677b41e6e44821f618",
+  "stand": "20260727"
+ },
+ "ki-vo/art-92": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "1c847d40a5119a623789ae61d7eab75bfac100b796dde5ca52f5987fe72e00c7",
+  "stand": "20260727"
+ },
+ "ki-vo/art-93": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "d419ad78d61c047300197ec7fa30d9f1e526378ba784e994e80b7968e51c1700",
+  "stand": "20260727"
+ },
+ "ki-vo/art-94": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "c262fc23b259d83f9a4d40de7f4b5581cf811e9d1da979f667cb0b4c7ecc4f2e",
+  "stand": "20260727"
+ },
+ "ki-vo/art-95": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "b1d2b37d74e0968b215f2bfcab6c04a5402078a5220c8a619904b84063d30d5b",
+  "stand": "20260727"
+ },
+ "ki-vo/art-96": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "468c5ec0c65c7cc8cbb697f5447a3a22c76a8fb2b7582fffe69cbc39a8a71bff",
+  "stand": "20260727"
+ },
+ "ki-vo/art-97": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "ae69e264c8c485a2b66686497420c74d69985868a0fd94473a7516dbcf25dc0a",
+  "stand": "20260727"
+ },
+ "ki-vo/art-98": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "bb735c07161f95ef05b445536d447ad6033c161a9dc4fbe91f1f7c950d7cb4df",
+  "stand": "20260727"
+ },
+ "ki-vo/art-99": {
+  "abgerufen": "2026-12-07T05:17:54+00:00",
+  "celex": "02024R1689-20260727",
+  "geaendert_am": "2026-12-06T18:55:08+00:00",
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "sha256": "af4df08c175fbf7956377306e37bc12684e95607cd917b41f9ccfb950ece1a84",
+  "stand": "20260727"
+ },
+ "listen/health_claims": {
+  "abgerufen": "2026-12-07T05:19:11+00:00",
+  "anzahl": 240,
+  "celex": "02012R0432-20250820",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02012R0432-20250820",
+  "sha256": "ae73cb9977c755c9ccc0d2117e06e8e724a61d8ce7ba2f51f087c4d73092936a",
+  "stand": "20250820"
+ },
+ "lmiv/anhang-i": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "c1ed4abe641145ebccd5d600306385738e25417b709d8a4caec75e161f699d29",
+  "stand": "20250401"
+ },
+ "lmiv/anhang-ii": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "57186e819a242e0807b7b6abbb3ee0c55bbdb9aa78754b6b46cc6a093ff2f22e",
+  "stand": "20250401"
+ },
+ "lmiv/anhang-iii": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "de91864b58259907c8db3cbb0f65935ae69f1916c4edb77e32762d7c0672b52d",
+  "stand": "20250401"
+ },
+ "lmiv/anhang-iv": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "630f25fdb52e297c972be8d84e789297cb158949a76696af7c6c2d09368c435c",
+  "stand": "20250401"
+ },
+ "lmiv/anhang-ix": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "ae13b0e465de0cecf8d00c5e3c663ed57fdd65c89ba9482408ea3813846c8c6b",
+  "stand": "20250401"
+ },
+ "lmiv/anhang-v": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "9cec30297031055aaf13c2a7910d350ba39d303bde9d6e7d7712770e2e226abc",
+  "stand": "20250401"
+ },
+ "lmiv/anhang-vi": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "67eb19e7796b736217c2fc846730a863c8ceac021eda773e7ce2fb586c142c28",
+  "stand": "20250401"
+ },
+ "lmiv/anhang-vii": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "30e404f2314015f8865b33c84de7405cf812376f162756924ba2ea23b142f2a7",
+  "stand": "20250401"
+ },
+ "lmiv/anhang-viii": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "a8192ebbdf56d066710af3ca0a6a779f56c44c69ee682e327e1933aee97b5ade",
+  "stand": "20250401"
+ },
+ "lmiv/anhang-x": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "61a337e81cf80c4b3a3f5a8cc96fbcce837135c8fed85771d0d7456a846cd369",
+  "stand": "20250401"
+ },
+ "lmiv/anhang-xi": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "c1ca3aa659f9d257f93a47f324bedc71f90ac12f1fabb6e3fe0f47657805b157",
+  "stand": "20250401"
+ },
+ "lmiv/anhang-xii": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "cbe5fb9dbffa41c05be67d561894b3c99d0244cf1e7d133f94f5a011f2a59d0e",
+  "stand": "20250401"
+ },
+ "lmiv/anhang-xiii": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "9a63d5efafa66a4668ce4dacc250db9975a799b21a27768acab3d3437aedbaa7",
+  "stand": "20250401"
+ },
+ "lmiv/anhang-xiv": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "579d9f6bb257b31a955c30159fc51eadea7750e4c712043a17cb09e7a839bf36",
+  "stand": "20250401"
+ },
+ "lmiv/anhang-xv": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "4bfd9bf2d26ac16851d96701c92c7bdfc112f2f9e4cfee2d1743dd15b160eef0",
+  "stand": "20250401"
+ },
+ "lmiv/art-1": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "64d6fde8f122b99edf3272cb78a67c6f4c653cb9882ff9e8b9ddf1ef6b4dee3b",
+  "stand": "20250401"
+ },
+ "lmiv/art-10": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "59f7ac84709f42a43b4a3140ac6f85e250c3b7cff4e91821f57205d4de58070e",
+  "stand": "20250401"
+ },
+ "lmiv/art-11": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "a15c7ce3ab7453b6e8ce4e7366a1aa908def17a681dd01d0dea654f6b0972e8d",
+  "stand": "20250401"
+ },
+ "lmiv/art-12": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "285852d16de2df02516dd815a2629817dc28f2a5e67e94d2fec31e0109671d0d",
+  "stand": "20250401"
+ },
+ "lmiv/art-13": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "1c04c131813630750fe4bff52c86e5a3876c133e8665998b312b55e107f7e32c",
+  "stand": "20250401"
+ },
+ "lmiv/art-14": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "6169425d11b6cefb5f2c422b42184ac0c60f1798bf0e0130082261249862d611",
+  "stand": "20250401"
+ },
+ "lmiv/art-15": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "6933e7e1850980702e8c0ca69d1930a446fd128fd251f4a312347290667a9c89",
+  "stand": "20250401"
+ },
+ "lmiv/art-16": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "9de52bcc291c87d2543c13195877749c0c0ef437bf2b44310eb40f92801b08ba",
+  "stand": "20250401"
+ },
+ "lmiv/art-17": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "676762ad6d329523d44419b0012c5c40b00c5397aa12eba6b43606401dd42e69",
+  "stand": "20250401"
+ },
+ "lmiv/art-18": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "f4901566693d0a7ff944db970bfc6a6ab2f7851dd979e1de6248220d9da4747c",
+  "stand": "20250401"
+ },
+ "lmiv/art-19": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "e1643952c1c9fa6498183c69c4cc0646c493473ef93278e6582d233431938560",
+  "stand": "20250401"
+ },
+ "lmiv/art-2": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "9bbb02a1d4115915ddbd09a734a38ed6b7b0783f447bc801572d8e0f2101528f",
+  "stand": "20250401"
+ },
+ "lmiv/art-20": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "0fcac0c8e5a47b1c2929bc33c8559209037097fdd7a2654fa5afcc558d5892cf",
+  "stand": "20250401"
+ },
+ "lmiv/art-21": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "41b47470a345e65f6d66e4bf3db1abf608a1e371f08fe94d4ae3ad0947495bf1",
+  "stand": "20250401"
+ },
+ "lmiv/art-22": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "c1fb9626f5aec36e9d010639f793b3c26c2c9447a914501a267052aed0633cf1",
+  "stand": "20250401"
+ },
+ "lmiv/art-23": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "95e1dac17c5ef92ab9fa7167fb3dae3c6d542f762c4ad4a0d2d1013ef64cc753",
+  "stand": "20250401"
+ },
+ "lmiv/art-24": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "32d790bba8d6d8964028805ea4882db7a5db9c0b3559e1738e4a6e740a78b9b3",
+  "stand": "20250401"
+ },
+ "lmiv/art-25": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "67986c367c31ecad4e6b28c5ebf0d3223cbcfba234ffff84825016b9eb9689b8",
+  "stand": "20250401"
+ },
+ "lmiv/art-26": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "7e68ffa7522cf694889489c56041673d0866f7d0b28a02c1ed1ed14f7eccc719",
+  "stand": "20250401"
+ },
+ "lmiv/art-27": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "d68f0a1c565534e8926931ccebf688359f43b9ca9fac9ba6baa551f7463bda4a",
+  "stand": "20250401"
+ },
+ "lmiv/art-28": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "5a5a3fa92ca07167344c847ab7cfbf10d485e86b582e460d2a98ed0a802d4fdb",
+  "stand": "20250401"
+ },
+ "lmiv/art-29": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "3dfe9cf96f34b9120ff3fe49f1600e7469b3ed032784070826bb8c564c3ad579",
+  "stand": "20250401"
+ },
+ "lmiv/art-3": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "1baabf44d2db011932fb1101b7466b545bf1de7c5cebe6fb056306896e9dc8a1",
+  "stand": "20250401"
+ },
+ "lmiv/art-30": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "d25786454482b5107a5434c76cff67b0e03b80494ae024cc21465223b0a8f39b",
+  "stand": "20250401"
+ },
+ "lmiv/art-31": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "3946bc432ff05cc85a03f2a7e9ec4b92b9973960fa758a588e0ad880a928c202",
+  "stand": "20250401"
+ },
+ "lmiv/art-32": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "62ed4b17524d90c57bd52a166c5a5035a539f11f8c7492e3bb41373d5ff12666",
+  "stand": "20250401"
+ },
+ "lmiv/art-33": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "c06fcd5098dfdfa043ea6c200edf26e2ad0630d2010875550b6cd7a4e42db99e",
+  "stand": "20250401"
+ },
+ "lmiv/art-34": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "a14ee930782350ab602ae21295d4f297a19e49f0a8e1083f796fc460cacddffb",
+  "stand": "20250401"
+ },
+ "lmiv/art-35": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "bdaf01977f51c89946210184bc2e9338cf6e36ef54bea29808a393b44b54f9b5",
+  "stand": "20250401"
+ },
+ "lmiv/art-36": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "28167de18647dac657641688ac792b17bb74e5ad4eace41b94d0ebd3bf7e7419",
+  "stand": "20250401"
+ },
+ "lmiv/art-37": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "40b09549c1205e5e649d039de471747c43a85e2e80d258e486272c06d07e7d93",
+  "stand": "20250401"
+ },
+ "lmiv/art-38": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "fb615fae29f5e2086d41869a1a7e06a35770f89e11d01380ec5a9b69ada8d8ec",
+  "stand": "20250401"
+ },
+ "lmiv/art-39": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "7422df11423ab199fe9e30d1cce374757273f136456f719d9f102de0c1fc6c4e",
+  "stand": "20250401"
+ },
+ "lmiv/art-4": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "0c12df06a3e57581b05895fec71e158aad11b9b167aff7543ad403a62a679589",
+  "stand": "20250401"
+ },
+ "lmiv/art-40": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "365d7f6aa5e8a79492090e3ddf1ed9de78b8f9562bfdabd5220420db66cfe3f1",
+  "stand": "20250401"
+ },
+ "lmiv/art-41": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "39b1feebb1a789ff48d789211b38b39b0f44ce9ce9b4df8e82420ad9baa3afb3",
+  "stand": "20250401"
+ },
+ "lmiv/art-42": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "577bf37cd83a56ecf48081a71342c9e3ce48d19f6289a11f31ff71f5cef83995",
+  "stand": "20250401"
+ },
+ "lmiv/art-43": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "8250351c95d09acb4d46af91daa19cf848fa87a93a3a62f48b31195d488ba2af",
+  "stand": "20250401"
+ },
+ "lmiv/art-44": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "250b4bcf6cc102ce1975bf829674db1ee7a05562d25bed95f3929b4ac067a068",
+  "stand": "20250401"
+ },
+ "lmiv/art-45": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "30a42805b923cbe40932bdbe187ad62bff5019318af994d1207629e121dd906c",
+  "stand": "20250401"
+ },
+ "lmiv/art-46": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "add84ea1ff0a999d97f9a64ac16737be29fa477075b048fdb65b45516c2cc910",
+  "stand": "20250401"
+ },
+ "lmiv/art-47": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "60fb87396fdbe3e4ef351ac76d4211eb4f51a2091b35730dc9837afba28f74a8",
+  "stand": "20250401"
+ },
+ "lmiv/art-48": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "bd3400db14d6ecf7ac855d9330be9a8c8ab3828895c134225673a6c5aa65fa44",
+  "stand": "20250401"
+ },
+ "lmiv/art-49": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "aadb587cbfb45af59fe711626e26d4ba562a2a18d41c98732c1ecb07cc3937c6",
+  "stand": "20250401"
+ },
+ "lmiv/art-5": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "be3e5fcf9c67350ecdd65e72df41eb270e19cf4fc1414710ef73c5abddd3ac60",
+  "stand": "20250401"
+ },
+ "lmiv/art-50": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "71b0c03866dfcd8061f17e7492735408025d5c53ac6ec8928fcfd8430bfcc89a",
+  "stand": "20250401"
+ },
+ "lmiv/art-51": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "943d96dea80fe278dae02ceaa703883eedd88fffff247bc02cce812ad17cef48",
+  "stand": "20250401"
+ },
+ "lmiv/art-52": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "ddc492fc23f670003e44911a7f12fb3075cffa3b6b80c70c37b71931b61e2f6f",
+  "stand": "20250401"
+ },
+ "lmiv/art-53": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "37a6f5c14a4fb09a7c4dbca4864af457ed178a70b78e0dc803ab28ae27a846cb",
+  "stand": "20250401"
+ },
+ "lmiv/art-54": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "7661f9aa45cc0f46a4965f325b14c715d30e4ae03725a2ee522627372fc02d03",
+  "stand": "20250401"
+ },
+ "lmiv/art-55": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "35674ae8600356476eb866ceb01ce1824b829c9200dec5cfd55bde4963348dc9",
+  "stand": "20250401"
+ },
+ "lmiv/art-6": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "c0c33331d9cbda25468d6538d2e7423e14f54de61d8b8b871a7b9282b1179015",
+  "stand": "20250401"
+ },
+ "lmiv/art-7": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "5bdc2c849fe35f263fc6a50db6b8ca25ff2f44ee070628b1e7ac9f29342b80bb",
+  "stand": "20250401"
+ },
+ "lmiv/art-8": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "25070ebf86fc8cc9dabd9e01d17770c1f3df767e6f0ca59128e35b54a0a8a5f7",
+  "stand": "20250401"
+ },
+ "lmiv/art-9": {
+  "abgerufen": "2026-12-07T05:18:15+00:00",
+  "celex": "02011R1169-20250401",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02011R1169-20250401",
+  "sha256": "b75ac053e9171608c631fad6aeee97750d21b93d0acfbfaa80da67b1beff6a18",
+  "stand": "20250401"
+ },
+ "pangv/1": {
+  "abgerufen": "2026-12-07T05:17:27+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/pangv_2022/xml.zip",
+  "sha256": "dd4de84b46b1f92500ac84825502907ffe4eaee1e22cdbbf90795e9be373aa48",
+  "stand": "20261119215532"
+ },
+ "pangv/10": {
+  "abgerufen": "2026-12-07T05:17:27+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/pangv_2022/xml.zip",
+  "sha256": "c4623cd5509b17bed2f9c074c14eecc7369ff121b43a989c1888d76dfc411f75",
+  "stand": "20261119215532"
+ },
+ "pangv/11": {
+  "abgerufen": "2026-12-07T05:17:27+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/pangv_2022/xml.zip",
+  "sha256": "f56604edac36139b59df8be622257b752ef5b12f2c3351b1cb2844b4279e674e",
+  "stand": "20261119215532"
+ },
+ "pangv/12": {
+  "abgerufen": "2026-12-07T05:17:27+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/pangv_2022/xml.zip",
+  "sha256": "dc621aa9631a97eee597b815fae1a7b16a6b83bf7740e075cd0bd3aeb4e23869",
+  "stand": "20261119215532"
+ },
+ "pangv/13": {
+  "abgerufen": "2026-12-07T05:17:27+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/pangv_2022/xml.zip",
+  "sha256": "b208b05f5ebb4c6a1a86eb5c12d45acc6ddb53f4cc4ece2c2ec503a866b519a8",
+  "stand": "20261119215532"
+ },
+ "pangv/14": {
+  "abgerufen": "2026-12-07T05:17:27+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/pangv_2022/xml.zip",
+  "sha256": "9f1f96286c05e522a2393d782a21aa7539cd26396f389c3fbdabb0f2aef38e27",
+  "stand": "20261119215532"
+ },
+ "pangv/15": {
+  "abgerufen": "2026-12-07T05:17:27+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/pangv_2022/xml.zip",
+  "sha256": "ac4b45e06f6b8ee8824aa67fe77db5b3366034a2a29090e74de4c772cc1d104c",
+  "stand": "20261119215532"
+ },
+ "pangv/16": {
+  "abgerufen": "2026-12-07T05:17:27+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/pangv_2022/xml.zip",
+  "sha256": "aac80ec3dd545a488627165dd0394fd35d054743e790bf17bfb33c6690fe22c6",
+  "stand": "20261119215532"
+ },
+ "pangv/17": {
+  "abgerufen": "2026-12-07T05:17:27+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/pangv_2022/xml.zip",
+  "sha256": "b346763e6d21568292f00403ff59eda7656b331259a4809d097d1f669727d010",
+  "stand": "20261119215532"
+ },
+ "pangv/19": {
+  "abgerufen": "2026-12-07T05:17:27+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/pangv_2022/xml.zip",
+  "sha256": "50c426673ff40fcd2102f77f528dfab35e69ddce1a3fefb86c22ffad2446b995",
+  "stand": "20261119215532"
+ },
+ "pangv/2": {
+  "abgerufen": "2026-12-07T05:17:27+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/pangv_2022/xml.zip",
+  "sha256": "2b10014d4f644c9754e29508947d819b580d5116f15a942b30b86513a0157ddd",
+  "stand": "20261119215532"
+ },
+ "pangv/20": {
+  "abgerufen": "2026-12-07T05:17:27+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/pangv_2022/xml.zip",
+  "sha256": "c0d8f94d573f1d8aa14160ab64f2741d74b795e74f22f84d04dbf4a7e2fd1a13",
+  "stand": "20261119215532"
+ },
+ "pangv/3": {
+  "abgerufen": "2026-12-07T05:17:27+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/pangv_2022/xml.zip",
+  "sha256": "eabb2a97fc05d5afe4e325c4cf7dde6b83e3300202c0d6c0c6afbb4fd826abea",
+  "stand": "20261119215532"
+ },
+ "pangv/4": {
+  "abgerufen": "2026-12-07T05:17:27+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/pangv_2022/xml.zip",
+  "sha256": "d4f5fb443d1ea7ea253dcd3d5052421ea5e68ba09852840e70fd5b208feb87f3",
+  "stand": "20261119215532"
+ },
+ "pangv/5": {
+  "abgerufen": "2026-12-07T05:17:27+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/pangv_2022/xml.zip",
+  "sha256": "92c47a61fd7be5cff4af0b324be3973aa4832285848f4b1280b9dfd506a7ec88",
+  "stand": "20261119215532"
+ },
+ "pangv/6": {
+  "abgerufen": "2026-12-07T05:17:27+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/pangv_2022/xml.zip",
+  "sha256": "65be00a17b0a258605be742be8805cbe20ded63a61e5d4f1bf8db56312ed0c69",
+  "stand": "20261119215532"
+ },
+ "pangv/7": {
+  "abgerufen": "2026-12-07T05:17:27+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/pangv_2022/xml.zip",
+  "sha256": "d307590f03a0857887b5656e02bcadb51fa2becc63dcce88b2624cf5d5813234",
+  "stand": "20261119215532"
+ },
+ "pangv/8": {
+  "abgerufen": "2026-12-07T05:17:27+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/pangv_2022/xml.zip",
+  "sha256": "fd921abd234b8809a61b90a92bf9492c2d801e4d1b8e8d8f42a7cf9a850b4cbe",
+  "stand": "20261119215532"
+ },
+ "pangv/9": {
+  "abgerufen": "2026-12-07T05:17:27+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/pangv_2022/xml.zip",
+  "sha256": "c7c52ae65197043a1ea1d9f54625675105257836fbf0b3790ad90e82aa594213",
+  "stand": "20261119215532"
+ },
+ "pangv/anhang": {
+  "abgerufen": "2026-12-07T05:17:27+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/pangv_2022/xml.zip",
+  "sha256": "704fa22ef446cf36b380395523450d69d3472e517f9fe1544de6356043702f5b",
+  "stand": "20261119215532"
+ },
+ "ugp-rl/anhang-i": {
+  "abgerufen": "2026-12-07T05:18:48+00:00",
+  "celex": "02005L0029-20260927",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02005L0029-20260927",
+  "sha256": "04e539019e706006965ab9a43942bf100806dd96a6b63d0de83dee63eb2ff105",
+  "stand": "20260927"
+ },
+ "ugp-rl/anhang-ii": {
+  "abgerufen": "2026-12-07T05:18:48+00:00",
+  "celex": "02005L0029-20260927",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02005L0029-20260927",
+  "sha256": "46caf86c00709f614e600ab2f17039a9524c500633d1f85f01959ac1bd40fc51",
+  "stand": "20260927"
+ },
+ "ugp-rl/art-1": {
+  "abgerufen": "2026-12-07T05:18:48+00:00",
+  "celex": "02005L0029-20260927",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02005L0029-20260927",
+  "sha256": "a90bd145816337ea4bd4c80ddbd8c5406e39f3b411b96142f36bfae8066e0b10",
+  "stand": "20260927"
+ },
+ "ugp-rl/art-10": {
+  "abgerufen": "2026-12-07T05:18:48+00:00",
+  "celex": "02005L0029-20260927",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02005L0029-20260927",
+  "sha256": "7c5630bb2cf4e9448620860027326e2aa327cb2cbccc029c8c9c6ce898a0ed9b",
+  "stand": "20260927"
+ },
+ "ugp-rl/art-11": {
+  "abgerufen": "2026-12-07T05:18:48+00:00",
+  "celex": "02005L0029-20260927",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02005L0029-20260927",
+  "sha256": "f5e9f9ca511367dfd4cea12c9cba786378cf087ae2be5d27942da8c470267e71",
+  "stand": "20260927"
+ },
+ "ugp-rl/art-11a": {
+  "abgerufen": "2026-12-07T05:18:48+00:00",
+  "celex": "02005L0029-20260927",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02005L0029-20260927",
+  "sha256": "25613b2db34981ac45a241705c65b3debbbbb48209a110e97d8b635a2bdfae00",
+  "stand": "20260927"
+ },
+ "ugp-rl/art-12": {
+  "abgerufen": "2026-12-07T05:18:48+00:00",
+  "celex": "02005L0029-20260927",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02005L0029-20260927",
+  "sha256": "cc2e92957fd78c1a7f037ab92971947b6c3fbb23797ca72c8fac4446096f7ed0",
+  "stand": "20260927"
+ },
+ "ugp-rl/art-13": {
+  "abgerufen": "2026-12-07T05:18:48+00:00",
+  "celex": "02005L0029-20260927",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02005L0029-20260927",
+  "sha256": "9de46bbc90b6ba7f6a63e12d0462df5ea98181ac0dddff4286fe29c0df034e2c",
+  "stand": "20260927"
+ },
+ "ugp-rl/art-14": {
+  "abgerufen": "2026-12-07T05:18:48+00:00",
+  "celex": "02005L0029-20260927",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02005L0029-20260927",
+  "sha256": "c76647d719e48b921e0fbf6223aefdc7c3563457621c6701e8dbe202261afdba",
+  "stand": "20260927"
+ },
+ "ugp-rl/art-15": {
+  "abgerufen": "2026-12-07T05:18:48+00:00",
+  "celex": "02005L0029-20260927",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02005L0029-20260927",
+  "sha256": "05f8c2c584de7eb7271c347aa825f800ee8404a690d2aa550d35b6d6a6f9e79f",
+  "stand": "20260927"
+ },
+ "ugp-rl/art-16": {
+  "abgerufen": "2026-12-07T05:18:48+00:00",
+  "celex": "02005L0029-20260927",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02005L0029-20260927",
+  "sha256": "2e0f398a85bf832fb1b5e777ff454943739b8b4fc20d6c6f57f2991093ff46a6",
+  "stand": "20260927"
+ },
+ "ugp-rl/art-17": {
+  "abgerufen": "2026-12-07T05:18:48+00:00",
+  "celex": "02005L0029-20260927",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02005L0029-20260927",
+  "sha256": "0364d37ffad9a2449d1a1b096605169d47fef7fc7c53db99b23b558d5f3a4fca",
+  "stand": "20260927"
+ },
+ "ugp-rl/art-18": {
+  "abgerufen": "2026-12-07T05:18:48+00:00",
+  "celex": "02005L0029-20260927",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02005L0029-20260927",
+  "sha256": "adee52128808d103809253bc2416d885844c82086f3abf7056107b0882e343e5",
+  "stand": "20260927"
+ },
+ "ugp-rl/art-19": {
+  "abgerufen": "2026-12-07T05:18:48+00:00",
+  "celex": "02005L0029-20260927",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02005L0029-20260927",
+  "sha256": "f58b8bcc6c1ce0aef95e9302afebe1c4bec90a79918448d52d478e5f8419aa20",
+  "stand": "20260927"
+ },
+ "ugp-rl/art-2": {
+  "abgerufen": "2026-12-07T05:18:48+00:00",
+  "celex": "02005L0029-20260927",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02005L0029-20260927",
+  "sha256": "b69d488a995ba9bd5119078efb74530910bc05f3bae0faaf3c0f424394350001",
+  "stand": "20260927"
+ },
+ "ugp-rl/art-20": {
+  "abgerufen": "2026-12-07T05:18:48+00:00",
+  "celex": "02005L0029-20260927",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02005L0029-20260927",
+  "sha256": "c1901ad4acf79f3351ec1212247d1ce02f011438ceb09ccfaa35c82d512534b0",
+  "stand": "20260927"
+ },
+ "ugp-rl/art-21": {
+  "abgerufen": "2026-12-07T05:18:48+00:00",
+  "celex": "02005L0029-20260927",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02005L0029-20260927",
+  "sha256": "86db43d3a897964b0edf95feb85e7998a39437a75084567366b41cb3c3a553d3",
+  "stand": "20260927"
+ },
+ "ugp-rl/art-3": {
+  "abgerufen": "2026-12-07T05:18:48+00:00",
+  "celex": "02005L0029-20260927",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02005L0029-20260927",
+  "sha256": "0a53c1cc28f0020df9d28746c6393dff4e410680bb80c74bd71be6b07a55aa57",
+  "stand": "20260927"
+ },
+ "ugp-rl/art-4": {
+  "abgerufen": "2026-12-07T05:18:48+00:00",
+  "celex": "02005L0029-20260927",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02005L0029-20260927",
+  "sha256": "5015c422797b8684a0069d7dddf9d0bfb67a212c718f94a11bdc5c0ee62cd3d2",
+  "stand": "20260927"
+ },
+ "ugp-rl/art-5": {
+  "abgerufen": "2026-12-07T05:18:48+00:00",
+  "celex": "02005L0029-20260927",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02005L0029-20260927",
+  "sha256": "225b1b17e40e51f6627e940dfd32c1e7a4bc9bbb2d4768955ecad441e7a35adf",
+  "stand": "20260927"
+ },
+ "ugp-rl/art-6": {
+  "abgerufen": "2026-12-07T05:18:48+00:00",
+  "celex": "02005L0029-20260927",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02005L0029-20260927",
+  "sha256": "c124ab622535934a5399f091ba88b4b1a4c6e935b10b783ed7f2e96bb299f41a",
+  "stand": "20260927"
+ },
+ "ugp-rl/art-7": {
+  "abgerufen": "2026-12-07T05:18:48+00:00",
+  "celex": "02005L0029-20260927",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02005L0029-20260927",
+  "sha256": "199639fd919f7c71b778ba13c6ef923849ef5ae366941901faed202c5e20df71",
+  "stand": "20260927"
+ },
+ "ugp-rl/art-8": {
+  "abgerufen": "2026-12-07T05:18:48+00:00",
+  "celex": "02005L0029-20260927",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02005L0029-20260927",
+  "sha256": "204942cc88e006e9e5de7762cff02474a399a68dc5e6e13299891308dcb5d814",
+  "stand": "20260927"
+ },
+ "ugp-rl/art-9": {
+  "abgerufen": "2026-12-07T05:18:48+00:00",
+  "celex": "02005L0029-20260927",
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://publications.europa.eu/resource/celex/02005L0029-20260927",
+  "sha256": "ffa35b53b874ad04d7eb1e2d12433ad90d44c865dfc5cd8b4e9c1c90ac269a98",
+  "stand": "20260927"
+ },
+ "uwg/1": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "2d062a8b592158e46f4da5e81e2ade6f0a59e623ed98d3c4058308856f659280",
+  "stand": "20261119215526"
+ },
+ "uwg/10": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "5f982d5b4265db1342044c6e4b5a895fa32fd116f676730c673f0531cc7d47c5",
+  "stand": "20261119215526"
+ },
+ "uwg/11": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "3ce702af43911fad439cf9ad7ebcb0990ff0967ece082d488a6f0e5a194aae18",
+  "stand": "20261119215526"
+ },
+ "uwg/12": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "a2cb142c20d2718e84ce86cdbd30d7748765e65b9c167228c4c624cd7f6cab1b",
+  "stand": "20261119215526"
+ },
+ "uwg/13": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "ecc2b39ff5fa25a8006a65363bc043e5d0550117c245de6f09fdf02ef1313231",
+  "stand": "20261119215526"
+ },
+ "uwg/13a": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "677999ca88b2fc50389d16ff98a786e6c21ce8bcb7a96862d7afc6668dcad732",
+  "stand": "20261119215526"
+ },
+ "uwg/14": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "22abf04e9c0bae54fb8bb384b7aa81fc3d16be291690c1c15f5e077c53931063",
+  "stand": "20261119215526"
+ },
+ "uwg/15": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "a8cd2800c2f5238d0a39c5d390a42d9dec15f9c63abdbbabd4b465a5c0eca9eb",
+  "stand": "20261119215526"
+ },
+ "uwg/15a": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "3b98839e888fd82b2527cc93708baa54a418f440a4f2392ef7626e5d60c438aa",
+  "stand": "20261119215526"
+ },
+ "uwg/15b": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "84eab5d8966d43f453a3fece99dba87d9c743a393247ef54957f5207200a1b7c",
+  "stand": "20261119215526"
+ },
+ "uwg/16": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "831cadff3b5354ed04e39aa517b3310fc73ca3cd86cf904fa593bca0921dc02c",
+  "stand": "20261119215526"
+ },
+ "uwg/19": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "98db8d3b0d8dbbd864ba43f078652d00e7baec9a728ac499e17bee5dec03ae19",
+  "stand": "20261119215526"
+ },
+ "uwg/2": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "317f13f23839ff72d546ab5937a9305594ba54cdf41accaa92a657f7274199a5",
+  "stand": "20261119215526"
+ },
+ "uwg/20": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "d11241c54e6c18033e8b3ed4f87c8591b6a94d53451ab535aa350e24ad5b5378",
+  "stand": "20261119215526"
+ },
+ "uwg/3": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "44bdf6411187ee3b7b3fc80ae8d409aa554a0d537f8e1e6f9f249a7888180c05",
+  "stand": "20261119215526"
+ },
+ "uwg/3a": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "e2f2e02598b9154a03409efb07d300d83924c27324a5fbb5b65fc5ede31c86cd",
+  "stand": "20261119215526"
+ },
+ "uwg/4": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "24a793a487d748f272eb5c5b060cbbeecd712c11d436a0b8e7f1e88d9e5fbcc9",
+  "stand": "20261119215526"
+ },
+ "uwg/4a": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "011522ac513674ee74239cb3fca363b6fa3f6b349aba955232cb3ba6cc7ef5eb",
+  "stand": "20261119215526"
+ },
+ "uwg/5": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "4970ff36896dc8b2452f7780f53082c6ed8b7882f5d943b5e1289b6ef83faf6d",
+  "stand": "20261119215526"
+ },
+ "uwg/5a": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "d3451ed48870482142edc8af6e230bc513a7c199852dd3ef872a8dc35d7a722b",
+  "stand": "20261119215526"
+ },
+ "uwg/5b": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "2d59e9b7a419dc03ef661cede2ab1ac7b170b880faf46c409cd905eb42f75616",
+  "stand": "20261119215526"
+ },
+ "uwg/5c": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "f71ef3d1eda82e5f83cbd25c4bcc4077bbacf1e044c9e54580c1c7a4bf214cff",
+  "stand": "20261119215526"
+ },
+ "uwg/6": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "69db09e4e59bff9cd9893a29e342e8b5922368fe8941493131ed7503f6b9efeb",
+  "stand": "20261119215526"
+ },
+ "uwg/7": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "7d58d652abc76feeac8ca62c7d627f252dc4368830cc1bb78f1ffa505eae3ac2",
+  "stand": "20261119215526"
+ },
+ "uwg/7a": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "f839feaf3d5008080401ed3380d3e569e4d56fb098092fce1591c55293c7f0d9",
+  "stand": "20261119215526"
+ },
+ "uwg/8": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "d9806f50eda0372cf0968a518f7089b8655226efb589a799cedf34bc39bc87f0",
+  "stand": "20261119215526"
+ },
+ "uwg/8a": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "fd6030e4e168e3ff97e5c48db509eabbfc9553736c0e5034d53f648c18eaeda1",
+  "stand": "20261119215526"
+ },
+ "uwg/8b": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "c92c24bc5ba65d680e1ae8a10d6b59902bfff203c99e0b0aa1fc654d1861fc52",
+  "stand": "20261119215526"
+ },
+ "uwg/8c": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "955bf39c79bdf80f7163b89bde6c6e10bad950270c4ca8c492273eaab4e29101",
+  "stand": "20261119215526"
+ },
+ "uwg/9": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "123e47dd2877fff5dae200633e55276cbd35f5dc4005ced12b814957217ffbe0",
+  "stand": "20261119215526"
+ },
+ "uwg/anhang": {
+  "abgerufen": "2026-12-07T05:17:18+00:00",
+  "celex": null,
+  "geaendert_am": null,
+  "pruefen": false,
+  "quelle": "https://www.gesetze-im-internet.de/uwg_2004/xml.zip",
+  "sha256": "b7f1cdddbe6b6bf65d50e34af498cc783d983dfa17082e3553cc06e8bb2538f8",
+  "stand": "20261119215526"
+ }
+}

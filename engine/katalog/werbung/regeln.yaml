@@ -1,0 +1,349 @@
+# OnClear Regelkatalog, Modul "werbung", Katalog v1 (Entwurf)
+#
+# WICHTIG: Kein Eintrag ist von einer Kanzlei abgenommen (fundstelle_geprueft: false).
+# Fundstellen und Auslöser sind ein Arbeitsentwurf für den Prototyp und müssen
+# vor jedem Einsatz bei Kunden von der Partnerkanzlei geprüft werden.
+#
+# typ: hart    -> Code entscheidet anhand von Mustern und extrahierten Merkmalen (keine KI)
+# typ: wertung -> das Gremium bewertet mit dem Prüfauftrag
+#
+# Muster sind reguläre Ausdrücke (Python, ohne Groß-/Kleinschreibung).
+
+- id: EMPCO-ALLG-UMWELTAUSSAGE
+  titel: Allgemeine Umweltaussage ohne anerkannte Umweltleistung
+  modul: werbung
+  version: 1
+  gueltig_ab: 2026-09-27
+  typ: hart
+  fundstelle: "UWG-Anhang (Umsetzung von Anhang I Nr. 4a UGP-RL i. d. F. RL (EU) 2024/825)"
+  fundstelle_geprueft: false
+  normtext_ref: [uwg/anhang, ugp-rl/anhang-i]
+  ausloeser:
+    muster:
+      - '\bklima[\s-]?neutral'
+      - '\bumwelt[\s-]?neutral'
+      - '\bklimafreundlich'
+      - '\bumweltfreundlich'
+      - '\bumweltschonend'
+      - '\bökologisch\b'
+      # "nachhaltig" ohne Umweltbezug (Wirksamkeit, Schönheit ...) und der Fachbegriff SAF zählen nicht (BGH I ZR 135/24)
+      - '\bnachhaltig(e|er|es|en)?\b(?!\s+(wirksamkeit|wirkung|schönheit|pflege|ergebnis|effekt|erfolg|wachstum|flugkraftstoff|kraftstoff))'
+      - '\bgrün(e|er|es|en)?\s+(produkt|wahl|verpackung|alternative|energie)'
+      - '\bCO2-?neutral'
+      - '\bklimapositiv'
+  pruefung:
+    art: muster_ohne_merkmal
+    merkmal: anerkannte_umweltleistung
+    # Zukunftsaussagen ("bis 2030 klimaneutral") prüft EMPCO-ZUKUNFT
+    ausnahme_muster: ['\bbis\s+20\d\d\b', '\bab\s+20\d\d\b']
+  ergebnis: rot
+  hinweis: "Allgemeine Umweltaussagen sind nur mit nachgewiesener anerkannter hervorragender Umweltleistung (z. B. EU-Umweltzeichen) zulässig."
+  umformulierung: "Konkrete, belegte Eigenschaft nennen, z. B. 'Verpackung zu 80 % aus Recyclingmaterial'."
+  abgenommen_von: null
+
+- id: EMPCO-SIEGEL
+  titel: Nachhaltigkeitssiegel ohne Zertifizierungssystem
+  modul: werbung
+  version: 1
+  gueltig_ab: 2026-09-27
+  typ: hart
+  fundstelle: "UWG-Anhang (Umsetzung von Anhang I Nr. 2a UGP-RL i. d. F. RL (EU) 2024/825)"
+  fundstelle_geprueft: false
+  normtext_ref: [uwg/anhang, ugp-rl/anhang-i]
+  ausloeser:
+    merkmale: [siegel]
+  pruefung:
+    art: siegel
+  ergebnis: rot
+  hinweis: "Nachhaltigkeitssiegel nur mit Zertifizierungssystem oder staatlicher Grundlage. Eigene Siegel sind unzulässig."
+  umformulierung: "Eigenes Siegel entfernen oder durch ein zertifiziertes bzw. staatliches Zeichen ersetzen."
+  abgenommen_von: null
+
+- id: EMPCO-KOMPENSATION
+  titel: Klimaneutralität durch Kompensation
+  modul: werbung
+  version: 1
+  gueltig_ab: 2026-09-27
+  typ: hart
+  fundstelle: "UWG-Anhang (Umsetzung von Anhang I Nr. 4c UGP-RL i. d. F. RL (EU) 2024/825)"
+  fundstelle_geprueft: false
+  normtext_ref: [uwg/anhang, ugp-rl/anhang-i]
+  ausloeser:
+    muster: ['\bklimaneutral', '\bCO2-?neutral', '\bklimapositiv', '\bnetto.?null']
+  pruefung:
+    art: muster_mit_bedingung
+    bedingung_muster: ['kompens', 'ausgegl', 'ausgleich', 'klimaschutzprojekt', 'zertifikat', 'aufforst']
+    oder_merkmal: kompensation_erwaehnt
+  ergebnis: rot
+  hinweis: "Aussagen zur Klimaneutralität eines Produkts, die auf Kompensation beruhen, sind unzulässig."
+  umformulierung: "Tatsächliche Reduktion beschreiben; Kompensation getrennt und ohne Produktbezug darstellen."
+  abgenommen_von: null
+
+- id: EMPCO-ZUKUNFT
+  titel: Zukünftige Umweltleistung ohne Umsetzungsplan
+  modul: werbung
+  version: 1
+  gueltig_ab: 2026-09-27
+  typ: wertung
+  fundstelle: "§ 5 UWG (Umsetzung von Art. 6 Abs. 2 lit. d UGP-RL i. d. F. RL (EU) 2024/825)"
+  fundstelle_geprueft: false
+  normtext_ref: [uwg/5, ugp-rl/art-6]
+  nur_muster: true          # nur zuordnen, wenn ein Jahr genannt ist; Modelle dürfen die Regel nicht ergänzen
+  ausloeser:
+    muster: ['\bbis\s+20\d\d\b.*(klima|co2|emission|netto|neutral|plastik)', '(klima|co2|emission|neutral).*\bbis\s+20\d\d\b']
+  pruefauftrag: >
+    Wird eine künftige Umweltleistung versprochen? Ist ein öffentlicher, konkreter und
+    unabhängig überprüfter Umsetzungsplan erkennbar? Ohne erkennbaren Plan mindestens Gelb.
+  ergebnis_bei_zweifel: gelb
+  abgenommen_von: null
+
+- id: EMPCO-SOZIAL
+  titel: Soziale oder ethische Aussage ohne Beleg
+  modul: werbung
+  version: 2
+  gueltig_ab: 2026-09-27
+  typ: wertung
+  nur_muster: true          # "vegan", "zertifiziert" o. Ä. sind keine sozialen Aussagen
+  fundstelle: "§ 5 UWG (Umsetzung RL (EU) 2024/825, soziale Merkmale)"
+  fundstelle_geprueft: false
+  normtext_ref: [uwg/5, ugp-rl/art-6]
+  ausloeser:
+    muster: ['\bfair(e|er|es)?\s+(produziert|gehandelt|arbeitsbedingungen|löhne|bezahlt)', '\btierwohl', '\bohne\s+kinderarbeit', '\bsozial\s+verantwort', '\bethisch']
+  pruefauftrag: >
+    Wird ein soziales oder ethisches Merkmal behauptet? Ist ein Beleg oder Zertifikat erkennbar?
+    Ohne Beleg mindestens Gelb.
+  ergebnis_bei_zweifel: gelb
+  abgenommen_von: null
+
+- id: UWG-5-SPITZENSTELLUNG
+  titel: Allein- oder Spitzenstellung
+  modul: werbung
+  version: 1
+  gueltig_ab: 2004-07-08
+  typ: wertung
+  fundstelle: "§ 5 Abs. 1 UWG"
+  fundstelle_geprueft: false
+  normtext_ref: [uwg/5]
+  ausloeser:
+    muster: ['\bnr\.?\s*1\b', '\bnummer\s+(1|eins)\b', 'marktführer', '\bbeste[nrs]?\b', '\beinzigartig', '\bunschlagbar', '\bdeutschlands\s+(größt|günstigst|meistverkauft)', '\bwie\s+(nichts|kein(e|en)?)\s+ander', 'testsieger']
+  pruefauftrag: >
+    Wird eine Allein- oder Spitzenstellung mit nachprüfbarem Tatsachenkern behauptet (Marktanteil, Rang,
+    Größe, Sicherheit, "das Original", "Nr. 1")? Ohne erkennbaren Beleg Gelb. Allgemeine Anpreisungen ohne
+    messbaren Vergleich sind Grün, z. B. "Top-Preise", "beste Konditionen" ohne Vergleichsbezug,
+    "Wer das Beste will, ...". Preis- oder Bestpreisgarantien ("immer der günstigste Preis, garantiert",
+    "nirgendwo günstiger") ohne Bedingungen im Werbemittel (Umfang, Erstattung, Vergleichsrahmen) sind Rot.
+  ergebnis_bei_zweifel: gelb
+  abgenommen_von: null
+
+- id: UWG-5-TESTWERBUNG
+  titel: Werbung mit Testergebnissen
+  modul: werbung
+  version: 2
+  gueltig_ab: 2004-07-08
+  typ: wertung
+  nur_muster: true          # nur echte Testwerbung; Studien- oder Wissenschaftsaussagen sind etwas anderes
+  fundstelle: "§ 5 Abs. 1 UWG"
+  fundstelle_geprueft: false
+  normtext_ref: [uwg/5]
+  ausloeser:
+    muster: ['testsieger', 'testsiegel', 'stiftung\s+warentest', 'öko-?test', '\btestnote\b', '\btesturteil\b', '\btestergebnis', '\bteilnote\b', '\bim\s+test\b', '\bnote\s+["„]?(sehr\s+)?gut', '\bausgezeichnet\s+(von|mit|durch)']
+    # Umweltzeichen sind keine Testwerbung (siehe EMPCO-SIEGEL)
+    ausnahme_muster: ['blaue[nmr]?\s+engel', 'eu[- ]?ecolabel', 'eu-umweltzeichen', 'nordic\s+swan', 'österreichische[sn]?\s+umweltzeichen']
+  pruefauftrag: >
+    Wird mit einem Test oder einer Auszeichnung geworben? Ob eine Fundstelle fehlt, entscheidet die harte
+    Regel UWG-5A-TEST-FUNDSTELLE, nicht du. Prüfe nur: Betrifft der Test genau dieses Produkt, ist er aktuell,
+    und gibt die Werbung Rang und Testurteil zutreffend wieder? Lässt sich das aus dem Werbemittel nicht
+    beurteilen, Gelb. Rot nur, wenn das Werbemittel selbst zeigt, dass die Angabe falsch ist.
+  ergebnis_bei_zweifel: gelb
+  abgenommen_von: null
+
+- id: UWG-5A-TEST-FUNDSTELLE
+  titel: Testwerbung ohne Fundstelle
+  modul: werbung
+  version: 1
+  gueltig_ab: 2004-07-08
+  typ: hart
+  fundstelle: "§ 5a Abs. 1 UWG (Fundstellenangabe bei Testwerbung, BGH-Rechtsprechung)"
+  fundstelle_geprueft: false
+  normtext_ref: [uwg/5a]
+  ausloeser:
+    muster: ['testsieger', 'stiftung\s+warentest', 'öko-?test', '\btestnote\b', '\btesturteil\b', '\bim\s+test\b', '\bnote\s+["„]?(sehr\s+)?gut']
+  pruefung:
+    art: muster_ohne_merkmal
+    merkmal: test_fundstelle_angegeben
+    ausnahme_muster: ['blaue[nmr]?\s+engel', 'eu[- ]?ecolabel', 'eu-umweltzeichen', 'nordic\s+swan', 'österreichische[sn]?\s+umweltzeichen']
+    # Eine Fundstelle (Ausgabe, Heft, Monat/Jahr, Link) irgendwo im Werbemittel genügt für diese Regel
+    ausnahme_gesamt_muster:
+      - '\b(ausgabe|heft)\s*(nr\.?\s*)?\d'
+      - '\b(0?[1-9]|1[0-2])\s*/\s*(19|20)\d\d\b'
+      - '\b(januar|februar|märz|april|mai|juni|juli|august|september|oktober|november|dezember)\s+(19|20)\d\d\b'
+      - '\b(test|oekotest|öko-test)\.de\b'
+      - '\bfundstelle\b'
+  ergebnis: rot
+  hinweis: "Wer mit einem Testergebnis wirbt, muss die Fundstelle (Veranstalter, Ausgabe bzw. Datum) leicht auffindbar angeben."
+  umformulierung: "Fundstelle ergänzen, z. B. 'Testsieger bei Stiftung Warentest, Ausgabe 05/2026'."
+  abgenommen_von: null
+
+- id: KIVO-50-KENNZEICHNUNG
+  titel: KI-erzeugter Bild- oder Videoinhalt ohne Kennzeichnung
+  modul: werbung
+  version: 1
+  gueltig_ab: 2026-08-02
+  typ: hart
+  fundstelle: "Art. 50 Abs. 4 VO (EU) 2024/1689 (KI-VO)"
+  fundstelle_geprueft: false
+  normtext_ref: [ki-vo/art-50]
+  ausloeser:
+    merkmale: [ki_generiert]
+  pruefung:
+    art: merkmal_stufen
+    stufen:
+      - wenn: {ki_generiert: sicher, ki_kennzeichnung: false}
+        ergebnis: rot
+      - wenn: {ki_generiert: wahrscheinlich, ki_kennzeichnung: false}
+        ergebnis: gelb
+  ergebnis: rot
+  hinweis: "KI-erzeugte oder manipulierte Bild-, Ton- oder Videoinhalte, die echt wirken, sind offenzulegen."
+  umformulierung: "Gut sichtbaren Hinweis ergänzen, z. B. 'Bild mit KI erstellt'."
+  abgenommen_von: null
+
+- id: PANGV-3-GESAMTPREIS
+  titel: Gesamtpreis nicht erkennbar
+  modul: werbung
+  version: 1
+  gueltig_ab: 2022-05-28
+  typ: hart
+  fundstelle: "§ 3 Abs. 1 PAngV"
+  fundstelle_geprueft: false
+  normtext_ref: [pangv/3]
+  ausloeser:
+    merkmale: [preis_angegeben]
+  pruefung:
+    art: merkmal_stufen
+    bezug_muster: ['\d+[,.]\d{2}\s*(€|eur)']
+    stufen:
+      - wenn: {preis_angegeben: true, gesamtpreis_erkennbar: false}
+        ergebnis: rot
+  ergebnis: rot
+  hinweis: "Gegenüber Verbrauchern ist der Gesamtpreis einschließlich Umsatzsteuer anzugeben."
+  umformulierung: "Endpreis inkl. MwSt. angeben, z. B. '49,90 € inkl. MwSt.'."
+  abgenommen_von: null
+
+- id: PANGV-4-GRUNDPREIS
+  titel: Grundpreis fehlt
+  modul: werbung
+  version: 1
+  gueltig_ab: 2022-05-28
+  typ: hart
+  fundstelle: "§ 4 Abs. 1 PAngV"
+  fundstelle_geprueft: false
+  normtext_ref: [pangv/4]
+  ausloeser:
+    merkmale: [ware_nach_menge]
+  pruefung:
+    art: merkmal_stufen
+    bezug_muster: ['\d+[,.]\d{2}\s*(€|eur)']
+    stufen:
+      - wenn: {preis_angegeben: true, ware_nach_menge: true, grundpreis_angegeben: false}
+        ergebnis: rot
+  ergebnis: rot
+  hinweis: "Bei Waren nach Gewicht, Volumen, Länge oder Fläche sind Menge und Grundpreis neben dem Gesamtpreis anzugeben."
+  umformulierung: "Grundpreis ergänzen, z. B. '1 kg = 9,98 €'."
+  abgenommen_von: null
+
+- id: PANGV-6-VERSANDKOSTEN
+  titel: Versandkosten fehlen im Fernabsatz
+  modul: werbung
+  version: 1
+  gueltig_ab: 2022-05-28
+  typ: hart
+  fundstelle: "§ 6 Abs. 1 PAngV"
+  fundstelle_geprueft: false
+  normtext_ref: [pangv/6]
+  ausloeser:
+    merkmale: [fernabsatz]
+  pruefung:
+    art: merkmal_stufen
+    bezug_muster: ['\d+[,.]\d{2}\s*(€|eur)']
+    stufen:
+      - wenn: {preis_angegeben: true, fernabsatz: true, versandkosten_angegeben: false}
+        ergebnis: rot
+  ergebnis: rot
+  hinweis: "Bei Angeboten im Fernabsatz (Online-Shop, Preissuchmaschine, Katalogbestellung) ist anzugeben, ob und welche Versandkosten anfallen."
+  umformulierung: "Hinweis ergänzen, z. B. 'zzgl. 4,95 € Versand' oder 'versandkostenfrei'."
+  abgenommen_von: null
+
+- id: PANGV-11-STREICHPREIS
+  titel: Preisermäßigung ohne niedrigsten Preis der letzten 30 Tage
+  modul: werbung
+  version: 1
+  gueltig_ab: 2022-05-28
+  typ: hart
+  fundstelle: "§ 11 Abs. 1 PAngV"
+  fundstelle_geprueft: false
+  normtext_ref: [pangv/11]
+  ausloeser:
+    merkmale: [streichpreis]
+  pruefung:
+    art: merkmal_stufen
+    bezug_muster: ['\d+[,.]\d{2}\s*(€|eur)']
+    stufen:
+      - wenn: {streichpreis: true, tiefstpreis_30_tage_angegeben: false}
+        ergebnis: rot
+      # EuGH C-330/23 (Aldi Süd, 2024): Ermäßigung muss sich auf den 30-Tage-Tiefstpreis beziehen
+      - wenn: {streichpreis: true, vergleichspreis_ist_tiefstpreis: false}
+        ergebnis: rot
+  ergebnis: rot
+  hinweis: "Bei einer Preisermäßigung ist der niedrigste Gesamtpreis der letzten 30 Tage vor der Ermäßigung anzugeben; die Ermäßigung muss sich auf diesen Preis beziehen."
+  umformulierung: "Als Vergleichspreis den niedrigsten Preis der letzten 30 Tage nennen."
+  abgenommen_von: null
+
+- id: LMIV-7-KRANKHEITSBEZUG
+  titel: Krankheitsbezogene Aussage bei Lebensmitteln
+  modul: werbung
+  version: 1
+  gueltig_ab: 2014-12-13
+  typ: hart
+  fundstelle: "Art. 7 Abs. 3 VO (EU) Nr. 1169/2011 (LMIV)"
+  fundstelle_geprueft: false
+  normtext_ref: [lmiv/art-7]
+  ausloeser:
+    merkmale: [krankheitsbezug]
+  pruefung:
+    art: merkmal_stufen
+    bezug_muster: ['heilt', 'gegen\s+(erkältung|grippe|krankheit|kopfschmerz)', 'beugt', 'lindert', 'schützt\s+vor', 'antibiotik', '\banti-?kater', 'diabet', 'erkältung']
+    stufen:
+      - wenn: {produktkategorie: [lebensmittel, nahrungsergaenzung], krankheitsbezug: true}
+        ergebnis: rot
+  ergebnis: rot
+  hinweis: "Lebensmitteln dürfen keine Eigenschaften der Vorbeugung, Behandlung oder Heilung von Krankheiten zugeschrieben werden."
+  umformulierung: "Krankheitsbezug streichen; nur zugelassene gesundheitsbezogene Angaben verwenden."
+  abgenommen_von: null
+
+- id: HCVO-10-GESUNDHEIT
+  titel: Gesundheitsbezogene Angabe bei Lebensmitteln
+  modul: werbung
+  version: 1
+  gueltig_ab: 2012-12-14
+  typ: wertung
+  fundstelle: "Art. 10 Abs. 1 VO (EG) Nr. 1924/2006 (Health-Claims-VO)"
+  fundstelle_geprueft: false
+  normtext_ref: [hcvo/art-10]
+  ausloeser:
+    muster: ['immunsystem', 'abwehrkr', '\bstärkt\b', '\bunterstützt\b.*(körper|funktion|konzentration|verdauung|haut|knochen)', '\bfördert\b', '\bgut\s+für\b', '\bentgiftet', '\bdetox']
+  liste: health_claims       # Abgleich mit dem Anhang der VO (EU) 432/2012
+  pruefauftrag: >
+    Nur bei Lebensmitteln und Nahrungsergänzung: Wird eine gesundheitsbezogene Angabe gemacht? Unter "kandidaten"
+    stehen die ähnlichsten zugelassenen Angaben aus dem Anhang der VO (EU) 432/2012 (Nährstoff, Wortlaut,
+    Bedingungen). Entspricht die Aussage einer davon sinngemäß, für einen im Werbemittel genannten Nährstoff?
+    Dann Grün mit Hinweis auf die Bedingungen. Geht sie darüber hinaus (stärker, krankheitsnah, anderer Nährstoff)
+    oder fehlt ein passender Kandidat, mindestens Gelb.
+    Produktnamen und Fantasiebegriffe, die eine bestimmte Körperfunktion versprechen ("Immun...", "Leber-Aktiv",
+    "MenoGlück", "Immunkraft"), sind spezifische Angaben: nur Grün, wenn sie mit einer zugelassenen Angabe
+    gleichbedeutend sind, sonst Rot, auch wenn die zugelassene Angabe an anderer Stelle (Rückseite, Sternchen)
+    steht. Ein allgemeiner Verweis auf Wohlbefinden oder Leistung ("Lernstark") ist Grün, wenn eine passende
+    zugelassene Angabe im Werbemittel beigefügt ist (Art. 10 Abs. 3 HCVO). Reine Schönheitsaussagen ohne Bezug
+    zu einer Körperfunktion ("Schönheit von innen") sind keine gesundheitsbezogenen Angaben. Bei anderen Produktkategorien Grün mit Hinweis, dass
+    die Regel nicht greift.
+  ergebnis_bei_zweifel: gelb
+  abgenommen_von: null

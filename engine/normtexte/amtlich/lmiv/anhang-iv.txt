@@ -1,0 +1,20 @@
+Quelle: https://publications.europa.eu/resource/celex/02011R1169-20250401 · Stand 20250401
+
+ANHANG IV
+DEFINITION DER X-HÖHE
+x-Höhe
+Legende
+1
+Oberlinie
+2
+Versallinie
+3
+Mittelinie
+4
+Grundlinie
+5
+Unterlinie
+6
+x-Höhe
+7
+Schriftgröße

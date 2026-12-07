@@ -1,0 +1,14 @@
+{
+ "quelle": "TESTDATEN – nicht amtlich, nur für den Testmodus. Echte Liste: python -m onclear normtexte laden",
+ "celex": null,
+ "stand": null,
+ "anzahl": 6,
+ "angaben": [
+  {"naehrstoff": "Vitamin C", "angabe": "Vitamin C trägt zu einer normalen Funktion des Immunsystems bei.", "bedingungen": "Nur für Lebensmittel, die mindestens eine nennenswerte Menge Vitamin C enthalten (Testdaten).", "beschraenkungen": ""},
+  {"naehrstoff": "Zink", "angabe": "Zink trägt zu einer normalen Funktion des Immunsystems bei.", "bedingungen": "Nur für Lebensmittel, die mindestens eine nennenswerte Menge Zink enthalten (Testdaten).", "beschraenkungen": ""},
+  {"naehrstoff": "Calcium", "angabe": "Calcium wird für die Erhaltung normaler Knochen benötigt.", "bedingungen": "Testdaten.", "beschraenkungen": ""},
+  {"naehrstoff": "Vitamin D", "angabe": "Vitamin D trägt zur Erhaltung normaler Knochen bei.", "bedingungen": "Testdaten.", "beschraenkungen": ""},
+  {"naehrstoff": "Magnesium", "angabe": "Magnesium trägt zur Verringerung von Müdigkeit und Ermüdung bei.", "bedingungen": "Testdaten.", "beschraenkungen": ""},
+  {"naehrstoff": "Ballaststoffe aus Gerstenkorn", "angabe": "Ballaststoffe aus Gerstenkorn tragen zur Erhöhung des Stuhlvolumens bei.", "bedingungen": "Testdaten.", "beschraenkungen": ""}
+ ]
+}

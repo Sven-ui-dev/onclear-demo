@@ -1,0 +1,47 @@
+Quelle: https://publications.europa.eu/resource/celex/02024R1689-20260727 · Stand 20260727
+
+Artikel 75c
+Verstöße, Geldbußen und Zwangsgelder
+(1)
+Stellt das Büro für Künstliche Intelligenz fest, dass ein Akteur, der in den Anwendungsbereich von Artikel 75 Absatz 1 fällt, die einschlägigen Bestimmungen dieser Verordnung oder die gemäß Artikel 75b für bindend erklärten Verpflichtungszusagen nicht einhält, so erlässt es einen Beschluss, mit dem ein solcher Verstoß festgestellt wird.
+(2)
+Vor Erlass des Beschlusses nach Absatz 1 teilt das Büro für Künstliche Intelligenz dem betreffenden Akteur seine vorläufige Beurteilung mit. In dieser vorläufigen Beurteilung erläutert das Büro für Künstliche Intelligenz, welche Maßnahmen es zu ergreifen beabsichtigt bzw. der betreffende Akteur ergreifen sollte, um der vorläufigen Beurteilung wirksam Rechnung zu tragen.
+(3)
+In dem Beschluss gemäß Absatz 1 dieses Artikels ordnet das Büro für Künstliche Intelligenz gegebenenfalls an, dass der betreffende Akteur die erforderlichen Maßnahmen ergreift, um die Einhaltung der einschlägigen Bestimmungen dieser Verordnung innerhalb einer angemessenen, darin genannten Frist sicherzustellen, und dass der Akteur Informationen über die Maßnahmen übermittelt, die er zu ergreifen beabsichtigt, um dem Beschluss nachzukommen. Der betreffende Akteur legt dem Büro für Künstliche Intelligenz eine Beschreibung der Maßnahmen vor, die er ergriffen hat, um die Einhaltung des Beschlusses durch ihre Umsetzung sicherzustellen. Bevor das Büro für Künstliche Intelligenz eine Maßnahme fordert, kann es einen strukturierten Dialog mit dem Akteur des betreffenden KI-Systems aufnehmen. Während dieses Dialogs kann der Akteur Verpflichtungszusagen gemäß Artikel 75b vorschlagen.
+(4)
+Ein nach Absatz 1 dieses Artikels erlassener Beschluss kann mit der Verhängung von Sanktionen gemäß Artikel 99 Absätze 3 bis 7 einhergehen, deren Bestimmungen sinngemäß für das Büro für Künstliche Intelligenz bei der Wahrnehmung seiner Aufsichts- und Durchsetzungsaufgaben gemäß Artikel 75 Absatz 1 gelten.
+Mit Geldbußen nach Artikel 99 Absatz 4 werden insbesondere belegt:
+a)
+Verstöße gegen anwendbare Bestimmungen dieser Verordnung, einschließlich der nicht in Artikel 99 Absatz 4 aufgeführten Bestimmungen;
+b)
+die Nichteinhaltung von Beschlüssen oder Maßnahmen, die gemäß den in Artikel 14 Absatz 4 oder Artikel 16 Absatz 3 der Verordnung (EU) 2019/1020 aufgeführten Befugnissen sowie den in Artikel 75a dieser Verordnung aufgeführten Befugnissen erlassen wurden;
+c)
+die Nichteinhaltung einer Verpflichtungszusage, die durch einen Beschluss gemäß Artikel 75b für bindend erklärt wurde.
+Die Übermittlung unrichtiger, unvollständiger oder irreführender Informationen an das Büro für Künstliche Intelligenz als Antwort auf ein Ersuchen wird mit Geldbußen gemäß Artikel 99 Absatz 5 belegt.
+(5)
+Das Büro für Künstliche Intelligenz kann einen Beschluss zur Verhängung von Zwangsgeldern erlassen, um die seiner Zuständigkeit unterliegenden Akteure gemäß Artikel 75 Absatz 1 zu zwingen,
+a)
+eine Untersuchung zu dulden,
+b)
+einem durch einen Beschluss gemäß Artikel 75a Absatz 3 angeordneten Informationsersuchen nachzukommen,
+c)
+sich einer durch einen Beschluss gemäß Artikel 75a Absatz 4 angeordneten Inspektion zu unterziehen,
+d)
+im Rahmen einer durch einen Beschluss gemäß Artikel 75a Absatz 4 angeordneten Inspektion richtige oder vollständige Antworten oder Erläuterungen zu geben,
+e)
+den gemäß der Befugnis nach Artikel 16 der Verordnung (EU) 2019/1020 angeordneten Korrekturmaßnahmen nachzukommen,
+f)
+durch Beschluss nach Artikel 75b für bindend erklärte Verpflichtungszusagen einzuhalten oder
+g)
+einem Beschluss nach Absatz 1 dieses Artikels nachzukommen.
+Diese Zwangsgelder müssen wirksam und verhältnismäßig sein und dürfen gegebenenfalls 5 % der durchschnittlichen Tageseinnahmen oder des durchschnittlichen weltweiten Jahresumsatzes im vorangegangenen Geschäftsjahr pro Tag, berechnet ab dem durch den Beschluss bestimmten Tag, nicht übersteigen.
+(6)
+Der Gerichtshof der Europäischen Union besitzt die unbeschränkte Befugnis zur Überprüfung von Beschlüssen, mit denen das Büro für Künstliche Intelligenz eine Geldbuße oder ein Zwangsgeld gemäß diesem Artikel verhängt hat. Er kann die verhängten Geldbußen oder Zwangsgelder aufheben, herabsetzen oder erhöhen.
+(7)
+Das Aufkommen aus den nach diesem Artikel verhängten Geldbußen oder Zwangsgeldern trägt zum Gesamthaushalt der Union bei.
+(8)
+Die Befugnisse, die dem Büro für Künstliche Intelligenz mit diesem Artikel übertragen wurden, verjähren nach einer Frist von fünf Jahren. Die Verjährungsfrist beginnt mit dem Tag, an dem der Verstoß begangen wird. Im Fall andauernder oder wiederholter Verstöße läuft die Verjährungsfrist jedoch ab dem Tag, an dem der Verstoß beendet wird.
+Die Befugnis des Büros für Künstliche Intelligenz zur Vollstreckung von Beschlüssen nach diesem Artikel verjährt nach Ablauf von fünf Jahren. Die Verjährungsfrist beginnt mit dem Tag, an dem der Beschluss rechtskräftig wird.
+In dem in Artikel 75d Absatz 3 genannten Durchführungsrechtsakt werden die Unterabsätze 1 und 2 dieses Absatzes näher festgelegt, einschließlich der Umstände, unter denen die Verjährungsfristen ausgesetzt werden.
+(9)
+Stellt das Büro für Künstliche Intelligenz fest, dass keine Gründe für den Erlass eines Beschlusses wegen Nichteinhaltung vorliegen, so schließt es das Verfahren mit einem Beschluss ab. Dieser Beschluss ist sofort anwendbar.
