@@ -118,7 +118,7 @@
 - id: UWG-5-SPITZENSTELLUNG
   titel: Allein- oder Spitzenstellung
   modul: werbung
-  version: 1
+  version: 2
   gueltig_ab: 2004-07-08
   typ: wertung
   fundstelle: "§ 5 Abs. 1 UWG"
@@ -132,6 +132,8 @@
     messbaren Vergleich sind Grün, z. B. "Top-Preise", "beste Konditionen" ohne Vergleichsbezug,
     "Wer das Beste will, ...". Preis- oder Bestpreisgarantien ("immer der günstigste Preis, garantiert",
     "nirgendwo günstiger") ohne Bedingungen im Werbemittel (Umfang, Erstattung, Vergleichsrahmen) sind Rot.
+    Nennt das Werbemittel solche Bedingungen (z. B. Frist, Vergleichsrahmen, Erstattung der Differenz, Link
+    zu den Garantiebedingungen), ist die Garantie Gelb: Bedingungen und Einhaltung prüfen lassen.
   ergebnis_bei_zweifel: gelb
   abgenommen_von: null
 
@@ -276,7 +278,7 @@
 - id: PANGV-11-STREICHPREIS
   titel: Preisermäßigung ohne niedrigsten Preis der letzten 30 Tage
   modul: werbung
-  version: 1
+  version: 2
   gueltig_ab: 2022-05-28
   typ: hart
   fundstelle: "§ 11 Abs. 1 PAngV"
@@ -293,6 +295,10 @@
       # EuGH C-330/23 (Aldi Süd, 2024): Ermäßigung muss sich auf den 30-Tage-Tiefstpreis beziehen
       - wenn: {streichpreis: true, vergleichspreis_ist_tiefstpreis: false}
         ergebnis: rot
+      # Vergleich mit ausdrücklicher UVP: nach h. M. keine Ermäßigung des eigenen Preises, Rechtsprechung uneinheitlich
+      - wenn: {uvp_vergleich: true, streichpreis: false}
+        ergebnis: gelb
+        hinweis: "Vergleich mit der UVP: nach überwiegender Ansicht keine Preisermäßigung im Sinne von § 11 PAngV, die Rechtsprechung ist aber uneinheitlich. Prüfen, ob die UVP aktuell und tatsächlich vom Hersteller stammt und ob die Gestaltung als eigene Ermäßigung verstanden werden kann."
   ergebnis: rot
   hinweis: "Bei einer Preisermäßigung ist der niedrigste Gesamtpreis der letzten 30 Tage vor der Ermäßigung anzugeben; die Ermäßigung muss sich auf diesen Preis beziehen."
   umformulierung: "Als Vergleichspreis den niedrigsten Preis der letzten 30 Tage nennen."

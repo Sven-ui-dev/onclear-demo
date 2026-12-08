@@ -85,6 +85,7 @@ EXTRAKTOR = {
                 "streichpreis": {"type": "boolean"},
                 "tiefstpreis_30_tage_angegeben": {"type": "boolean"},
                 "vergleichspreis_ist_tiefstpreis": {"type": "boolean"},
+                "uvp_vergleich": {"type": "boolean"},
                 "siegel": {
                     "type": "array",
                     "items": {

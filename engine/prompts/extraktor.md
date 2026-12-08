@@ -14,11 +14,19 @@ Aufgaben:
 2. Fülle ALLE Merkmale ausdrücklich mit true/false bzw. dem passenden Wert. Wenn kein Preis vorkommt,
    setze preis_angegeben=false und die übrigen Preisfelder ebenfalls auf false.
    - produktkategorie: wofür geworben wird
-   - preis_angegeben, gesamtpreis_erkennbar (Endpreis inkl. MwSt. für Verbraucher erkennbar)
+   - preis_angegeben, gesamtpreis_erkennbar (Endpreis inkl. MwSt. für Verbraucher erkennbar). KEINE Preise sind
+     Sparraten, Anlagebeträge, Spenden, Gehälter, Bonusbeträge oder Rabattcodes ohne Warenpreis
    - ware_nach_menge: Die beworbene Ware wird üblicherweise nach Gewicht, Volumen, Länge oder Fläche
      verkauft (z. B. Duschgel, Lebensmittel, Waschmittel), AUCH WENN im Werbemittel keine Menge steht
-   - grundpreis_angegeben: Preis je kg, l, 100 g oder 100 ml ist angegeben
-   - streichpreis (Preisermäßigung, Vergleichspreis, Prozentrabatt), tiefstpreis_30_tage_angegeben
+   - grundpreis_angegeben: Preis je kg, l, 100 g oder 100 ml ist angegeben. Auch true, wenn die Ware genau
+     1 kg, 1.000 g, 1 l oder 1.000 ml enthält: dann ist der Grundpreis mit dem Gesamtpreis identisch (§ 4 Abs. 1 PAngV)
+   - streichpreis (Preisermäßigung gegenüber dem EIGENEN früheren Preis, Prozentrabatt auf einen genannten Preis),
+     tiefstpreis_30_tage_angegeben. Wird nur ein ausdrücklich als „UVP“ / „unverbindliche Preisempfehlung“
+     bezeichneter Vergleichspreis genannt, OHNE hervorgehobene Ersparnis (Prozent, „statt“, „sparen“), ist das
+     KEIN Streichpreis: streichpreis=false und uvp_vergleich=true. Steht neben der UVP eine Prozentangabe oder
+     Ersparnis, gilt das als Preisermäßigung (OLG Düsseldorf, 18.12.2025, I-20 U 43/25): streichpreis=true und
+     uvp_vergleich=true. Ein Rabattcode oder Gutschein ohne konkreten Warenpreis ist kein Streichpreis
+   - uvp_vergleich: der Preis wird mit einer ausdrücklich genannten UVP des Herstellers verglichen
    - vergleichspreis_ist_tiefstpreis: true, wenn sich die Ermäßigung auf den genannten niedrigsten Preis der
      letzten 30 Tage bezieht (gleicher Betrag); false, wenn ein anderer, höherer Vergleichspreis genannt ist;
      ohne Streichpreis true
@@ -29,7 +37,9 @@ Aufgaben:
      staatlich anerkanntem Umweltzeichen
    - kompensation_erwaehnt: NUR true, wenn das Werbemittel ausdrücklich Ausgleich, Kompensation, Zertifikate
      oder Klimaschutzprojekte nennt. "Klimaneutral" allein ist KEINE Erwähnung von Kompensation.
-   - ki_generiert: nein / wahrscheinlich / sicher, ob Bild- oder Videoinhalte künstlich erzeugt wirken
+   - ki_generiert: nein / wahrscheinlich / sicher, ob Bild- oder Videoinhalte künstlich erzeugt wirken.
+     Sagt die Zusatzinformation des Nutzers, dass ein Bild, Foto, Video oder eine Person KI-generiert ist,
+     gilt "sicher" – auch wenn das Motiv selbst das nicht erkennen lässt
    - ki_kennzeichnung: ob ein sichtbarer Hinweis auf KI-Erzeugung vorhanden ist (z. B. "Bild mit KI erstellt")
    - fernabsatz: NUR true, wenn das Werbemittel erkennbar ein Angebot zur Bestellung von WAREN aus der Ferne
      ist, die versandt werden (Online-Shop, Warenkorb, Preissuchmaschine, Versandkatalog, "jetzt bestellen").

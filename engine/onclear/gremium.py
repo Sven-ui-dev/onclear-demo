@@ -225,6 +225,16 @@ class Gremium:
                                              "veto_runden": b.veto_runden})
                 erg.befunde.append(b)
 
+        # 7. Doppelmeldungen zusammenfassen: Krankheitsbezug (LMIV Art. 7 Abs. 3) ist strenger als HCVO
+        krank = {b.aussage_id for b in erg.befunde
+                 if b.regel_id == "LMIV-7-KRANKHEITSBEZUG" and b.ampel == "rot" and b.aussage_id != "gesamt"}
+        if krank:
+            weg = [b for b in erg.befunde if b.regel_id == "HCVO-10-GESUNDHEIT" and b.aussage_id in krank]
+            if weg:
+                erg.befunde = [b for b in erg.befunde if b not in weg]
+                self.prot.eintrag("befund_zusammengefasst", {"regel": "HCVO-10-GESUNDHEIT", "anzahl": len(weg),
+                                                             "grund": "gleiche Aussage bereits als Krankheitsbezug rot"})
+
     def _gutachten_parallel(self, aussagen, zuordnung: dict[str, set[str]], merkmale, vetos) -> dict[str, list[Befund]]:
         prov, modell = self.providers["gutachter"]
         kat = merkmale.get("produktkategorie", "sonstiges")
