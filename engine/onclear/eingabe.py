@@ -79,6 +79,9 @@ def lade(quelle: str, test_mode: bool = False) -> Werbemittel:
     if suffix == ".pdf":
         if test_mode and not begleit_text:
             raise EingabeFehler(f"Im Testmodus braucht ein PDF eine Begleitdatei {begleit.name}.")
-        return Werbemittel(p.name, roh, _sha(roh), [{"type": "pdf", "data": roh}], begleit_text)
+        blocks = [{"type": "pdf", "data": roh}]
+        if begleit_text and not test_mode:
+            blocks.append({"type": "text", "text": f"Zusatzinformation des Nutzers zum Dokument:\n{begleit_text}"})
+        return Werbemittel(p.name, roh, _sha(roh), blocks, begleit_text)
 
     raise EingabeFehler(f"Dateityp {suffix} wird nicht unterstützt (Text, HTML, PNG, JPG, WEBP, GIF, PDF, URL).")

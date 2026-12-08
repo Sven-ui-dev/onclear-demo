@@ -329,14 +329,14 @@
 - id: HCVO-10-GESUNDHEIT
   titel: Gesundheitsbezogene Angabe bei Lebensmitteln
   modul: werbung
-  version: 1
+  version: 2
   gueltig_ab: 2012-12-14
   typ: wertung
   fundstelle: "Art. 10 Abs. 1 VO (EG) Nr. 1924/2006 (Health-Claims-VO)"
   fundstelle_geprueft: false
   normtext_ref: [hcvo/art-10]
   ausloeser:
-    muster: ['immunsystem', 'abwehrkr', '\bstärkt\b', '\bunterstützt\b.*(körper|funktion|konzentration|verdauung|haut|knochen)', '\bfördert\b', '\bgut\s+für\b', '\bentgiftet', '\bdetox']
+    muster: ['immunsystem', 'abwehrkr', '\bstärkt\b', '\bunterstützt\b.*(körper|funktion|konzentration|verdauung|haut|knochen)', '\bfördert\b', '\bgut\s+für\b', '\bentgiftet', '\bdetox', '\btr(ä|a)gt\s+zu', '\btragen\s+zu', 'cholesterin', '\bnormalen?\s+\w*(funktion|spiegel)']
   liste: health_claims       # Abgleich mit dem Anhang der VO (EU) 432/2012
   pruefauftrag: >
     Nur bei Lebensmitteln und Nahrungsergänzung: Wird eine gesundheitsbezogene Angabe gemacht? Unter "kandidaten"

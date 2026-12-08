@@ -49,5 +49,10 @@ Aufgaben:
      mit einer Krankheit, einem Krankheitszustand oder einer medizinischen Behandlung in Verbindung gebracht,
      auch ohne ausdrückliches Heilversprechen (z. B. "zu jedem Antibiotikum", "Anti-Kater", "bei Erkältung",
      "für Diabetiker geeignet gegen ...")
+     NICHT krankheitsbezug: der Wortlaut zugelassener Angaben nach VO (EU) Nr. 432/2012 (z. B. "trägt zur
+     Aufrechterhaltung eines normalen Cholesterinspiegels im Blut bei", "trägt zu einer normalen Funktion des
+     Immunsystems bei") und allgemeine Wohlbefindens-Aussagen ohne Krankheit ("gut für dein Herz", "für dein
+     Wohlbefinden"). Ein normaler Körperwert ist keine Krankheit; erst "senkt den Cholesterinspiegel",
+     "gegen hohen Cholesterinspiegel", "beugt Herzinfarkt vor" ist krankheitsbezug
    - gesundheitsbezug: Wirkung auf Gesundheit oder Körperfunktionen wird versprochen
 3. Erfinde nichts. Was nicht erkennbar ist, wird nicht behauptet.

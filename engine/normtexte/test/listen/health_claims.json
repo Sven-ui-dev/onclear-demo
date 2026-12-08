@@ -1,14 +1,56 @@
 {
- "quelle": "TESTDATEN – nicht amtlich, nur für den Testmodus. Echte Liste: python -m onclear normtexte laden",
- "celex": null,
- "stand": null,
- "anzahl": 6,
- "angaben": [
-  {"naehrstoff": "Vitamin C", "angabe": "Vitamin C trägt zu einer normalen Funktion des Immunsystems bei.", "bedingungen": "Nur für Lebensmittel, die mindestens eine nennenswerte Menge Vitamin C enthalten (Testdaten).", "beschraenkungen": ""},
-  {"naehrstoff": "Zink", "angabe": "Zink trägt zu einer normalen Funktion des Immunsystems bei.", "bedingungen": "Nur für Lebensmittel, die mindestens eine nennenswerte Menge Zink enthalten (Testdaten).", "beschraenkungen": ""},
-  {"naehrstoff": "Calcium", "angabe": "Calcium wird für die Erhaltung normaler Knochen benötigt.", "bedingungen": "Testdaten.", "beschraenkungen": ""},
-  {"naehrstoff": "Vitamin D", "angabe": "Vitamin D trägt zur Erhaltung normaler Knochen bei.", "bedingungen": "Testdaten.", "beschraenkungen": ""},
-  {"naehrstoff": "Magnesium", "angabe": "Magnesium trägt zur Verringerung von Müdigkeit und Ermüdung bei.", "bedingungen": "Testdaten.", "beschraenkungen": ""},
-  {"naehrstoff": "Ballaststoffe aus Gerstenkorn", "angabe": "Ballaststoffe aus Gerstenkorn tragen zur Erhöhung des Stuhlvolumens bei.", "bedingungen": "Testdaten.", "beschraenkungen": ""}
- ]
+  "quelle": "TESTDATEN – nicht amtlich, nur für den Testmodus. Echte Liste: python -m onclear normtexte laden",
+  "celex": null,
+  "stand": null,
+  "anzahl": 8,
+  "angaben": [
+    {
+      "naehrstoff": "Vitamin C",
+      "angabe": "Vitamin C trägt zu einer normalen Funktion des Immunsystems bei.",
+      "bedingungen": "Nur für Lebensmittel, die mindestens eine nennenswerte Menge Vitamin C enthalten (Testdaten).",
+      "beschraenkungen": ""
+    },
+    {
+      "naehrstoff": "Zink",
+      "angabe": "Zink trägt zu einer normalen Funktion des Immunsystems bei.",
+      "bedingungen": "Nur für Lebensmittel, die mindestens eine nennenswerte Menge Zink enthalten (Testdaten).",
+      "beschraenkungen": ""
+    },
+    {
+      "naehrstoff": "Calcium",
+      "angabe": "Calcium wird für die Erhaltung normaler Knochen benötigt.",
+      "bedingungen": "Testdaten.",
+      "beschraenkungen": ""
+    },
+    {
+      "naehrstoff": "Vitamin D",
+      "angabe": "Vitamin D trägt zur Erhaltung normaler Knochen bei.",
+      "bedingungen": "Testdaten.",
+      "beschraenkungen": ""
+    },
+    {
+      "naehrstoff": "Magnesium",
+      "angabe": "Magnesium trägt zur Verringerung von Müdigkeit und Ermüdung bei.",
+      "bedingungen": "Testdaten.",
+      "beschraenkungen": ""
+    },
+    {
+      "naehrstoff": "Ballaststoffe aus Gerstenkorn",
+      "angabe": "Ballaststoffe aus Gerstenkorn tragen zur Erhöhung des Stuhlvolumens bei.",
+      "bedingungen": "Testdaten.",
+      "beschraenkungen": ""
+    },
+    {
+      "naehrstoff": "Beta-Glucane",
+      "angabe": "Beta-Glucane tragen zur Aufrechterhaltung eines normalen Cholesterinspiegels im Blut bei.",
+      "bedingungen": "Mindestens 1 g Beta-Glucan aus Hafer, Haferkleie, Gerste, Gerstenkleie oder Gemischen je angegebener Portion; Hinweis, dass sich die positive Wirkung bei täglicher Aufnahme von 3 g Beta-Glucan einstellt (Testdaten).",
+      "beschraenkungen": ""
+    },
+    {
+      "naehrstoff": "Eisen",
+      "angabe": "Eisen trägt zur normalen kognitiven Entwicklung von Kindern bei.",
+      "bedingungen": "Nur für Lebensmittel, die mindestens eine nennenswerte Menge Eisen enthalten (Testdaten).",
+      "beschraenkungen": ""
+    }
+  ]
 }

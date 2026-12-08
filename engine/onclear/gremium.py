@@ -225,6 +225,19 @@ class Gremium:
                                              "veto_runden": b.veto_runden})
                 erg.befunde.append(b)
 
+        # 6b. Widerspruch auflösen: Krankheitsbezug nur aus dem Extraktor-Merkmal (kein Krankheitswort in einer
+        #     Aussage, daher "gesamt"), während alle gesundheitsbezogenen Aussagen wörtlich zugelassenen Angaben
+        #     (VO 432/2012) entsprechen -> der Merkmalswert ist ein Fehlgriff, LMIV-7 wird verworfen.
+        #     LMIV-7 auf einer konkreten Aussage (Krankheitswort gefunden) bleibt immer stehen.
+        hcvo = [b for b in erg.befunde if b.regel_id == "HCVO-10-GESUNDHEIT"]
+        if hcvo and all(b.ampel == "gruen" for b in hcvo) and any(b.quelle == "liste" for b in hcvo):
+            weg = [b for b in erg.befunde if b.regel_id == "LMIV-7-KRANKHEITSBEZUG" and b.aussage_id == "gesamt"]
+            if weg:
+                erg.befunde = [b for b in erg.befunde if b not in weg]
+                self.prot.eintrag("befund_verworfen", {"regel": "LMIV-7-KRANKHEITSBEZUG", "anzahl": len(weg),
+                                                       "grund": "kein Krankheitswort; gesundheitsbezogene Aussagen "
+                                                                "entsprechen zugelassenen Angaben"})
+
         # 7. Doppelmeldungen zusammenfassen: Krankheitsbezug (LMIV Art. 7 Abs. 3) ist strenger als HCVO
         krank = {b.aussage_id for b in erg.befunde
                  if b.regel_id == "LMIV-7-KRANKHEITSBEZUG" and b.ampel == "rot" and b.aussage_id != "gesamt"}
@@ -288,10 +301,13 @@ class Gremium:
         if (kat in ("lebensmittel", "nahrungsergaenzung") and bester and bester.score >= listen.SCHWELLE_GRUEN
                 and bester.angabe.naehrstoff in stoffe):
             bed = bester.angabe.bedingungen or "–"
+            vorsatz = listen.vorsatz(a.text)
+            zusatz = (f" Die vorangestellte allgemeine Aussage \u201e{vorsatz}\u201c ist nur zusammen mit dieser "
+                      f"zugelassenen Angabe zulässig (Art. 10 Abs. 3 VO (EG) Nr. 1924/2006).") if vorsatz else ""
             return Befund(a.id, r.id, r.version, "liste", "gruen",
                           f"Entspricht der zugelassenen Angabe für {bester.angabe.naehrstoff}: "
                           f"\u201e{bester.angabe.angabe}\u201c (Übereinstimmung {bester.score:.0%}). "
-                          f"Verwendungsbedingungen beachten: {bed}",
+                          f"Verwendungsbedingungen beachten: {bed}{zusatz}",
                           fundstelle="Anhang VO (EU) Nr. 432/2012", fundstelle_geprueft=False), None
         return None, {"naehrstoffe_im_werbemittel": sorted(stoffe),
                       "kandidaten": [{"naehrstoff": t.angabe.naehrstoff, "angabe": t.angabe.angabe,

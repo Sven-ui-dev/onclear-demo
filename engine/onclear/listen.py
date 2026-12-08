@@ -121,8 +121,17 @@ def lade(pfad: Path) -> list[Angabe]:
 
 def _stoff_muster(stoff: str) -> re.Pattern:
     # "Vitamin C" -> \bvitamin\s*c\b ; Klammerzusätze und Synonyme mit Schrägstrich berücksichtigen
+    # Bindestrich wie Leerzeichen; Wörter ab 5 Buchstaben ohne Flexionsendung ("Beta-Glucane" ~ "Beta-Glucan")
     teile = [t.strip() for t in re.split(r"/|\(|\)|,| oder ", stoff) if len(t.strip()) >= 3]
-    alts = [r"\s*".join(re.escape(w) for w in t.lower().split()) for t in teile] or [re.escape(stoff.lower())]
+
+    def wort(w: str) -> str:
+        if len(w) >= 5:
+            stamm = re.sub(r"(en|e|n|s)$", "", w)
+            return re.escape(stamm) + r"(?:en|e|n|s)?"
+        return re.escape(w)
+
+    alts = [r"[\s-]*".join(wort(w) for w in re.split(r"[\s-]+", t.lower()) if w) for t in teile] \
+        or [re.escape(stoff.lower())]
     return re.compile(r"\b(" + "|".join(alts) + r")\b", re.I)
 
 
@@ -142,11 +151,27 @@ def _score(a: str, b: str) -> float:
     return round(max(seq, jac), 3)
 
 
+_VORSATZ = re.compile(r"^\s*([^:]{2,60}):\s*(.{20,})$", re.S)
+
+
+def vorsatz(aussage: str) -> str:
+    """Kurzer allgemeiner Vorsatz vor einem Doppelpunkt ("Gut für dein Herz: ..."), höchstens 6 Wörter."""
+    m = _VORSATZ.match(aussage)
+    return m.group(1).strip() if m and len(m.group(1).split()) <= 6 else ""
+
+
+def _score_aussage(aussage: str, angabe: str) -> float:
+    s = _score(aussage, angabe)
+    if vorsatz(aussage):
+        s = max(s, _score(_VORSATZ.match(aussage).group(2), angabe))
+    return s
+
+
 def abgleich(liste: list[Angabe], aussage: str, werbemittel_text: str) -> tuple[set[str], list[Treffer]]:
     """Gibt (gefundene Nährstoffe, beste Kandidaten) zurück. Ohne Nährstoff: Kandidaten über alle Angaben."""
     stoffe = naehrstoffe_im_text(liste, werbemittel_text)
     basis = [a for a in liste if a.naehrstoff in stoffe] if stoffe else liste
-    treffer = sorted((Treffer(a, _score(aussage, a.angabe)) for a in basis), key=lambda t: -t.score)
+    treffer = sorted((Treffer(a, _score_aussage(aussage, a.angabe)) for a in basis), key=lambda t: -t.score)
     # Mit erkanntem Nährstoff alle seine Angaben zeigen (Wortähnlichkeit erkennt Synonyme wie
     # "Abwehrkräfte" ~ "Immunsystem" nicht), sonst nur die ähnlichsten
     return stoffe, treffer[:KANDIDATEN_MIT_STOFF if stoffe else KANDIDATEN]
