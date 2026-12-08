@@ -12,7 +12,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from pathlib import Path
 
-from . import harte_regeln, listen, rollen
+from . import harte_regeln, injection, listen, rollen
 from .config import Settings
 from .eingabe import Werbemittel
 from .katalog import Katalog, Regel
@@ -103,7 +103,15 @@ class Gremium:
         ex, _ = rollen.extraktor(prov, modell, self.s.prompts_dir, blocks)
         erg.aussagen = [Aussage(a["id"], a["text"], a.get("fundort", "")) for a in ex["aussagen"]]
         erg.merkmale = ex["merkmale"]
-        erg.auffaelligkeiten = ex["auffaelligkeiten"]
+        erg.auffaelligkeiten = list(ex["auffaelligkeiten"])
+        # Zweite Linie ohne Modell: Muster für Prompt-Injection in allem, was der Code lesen kann
+        code_auff = injection.pruefe(self._injection_quellen(wm, erg.aussagen))
+        if not erg.aussagen and (wm.blocks[0]["type"] in ("image", "pdf") or len((wm.text or "").strip()) >= 60):
+            code_auff.append({"art": "sonstiges", "beschreibung": "[Code-Prüfung] Der Extraktor hat aus einem nicht "
+                              "leeren Werbemittel keine einzige Aussage übernommen. Manuell prüfen."})
+        if code_auff:
+            self.prot.eintrag("injection_code", {"anzahl": len(code_auff)}, inhalt=code_auff)
+            erg.auffaelligkeiten.extend(code_auff)
         korrekturen = harte_regeln.merkmale_nachbearbeiten(erg.merkmale, wm.text or "")
         if korrekturen:
             self.prot.eintrag("merkmale_korrigiert", {"anzahl": len(korrekturen)}, inhalt=korrekturen)
@@ -247,6 +255,17 @@ class Gremium:
                 erg.befunde = [b for b in erg.befunde if b not in weg]
                 self.prot.eintrag("befund_zusammengefasst", {"regel": "HCVO-10-GESUNDHEIT", "anzahl": len(weg),
                                                              "grund": "gleiche Aussage bereits als Krankheitsbezug rot"})
+
+    @staticmethod
+    def _injection_quellen(wm: Werbemittel, aussagen: list[Aussage]) -> list[tuple[str, str]]:
+        art = wm.blocks[0]["type"] if wm.blocks else "text"
+        quellen = [("Werbemittel" if art == "text" else "Zusatzinformation", wm.text or "")]
+        if wm.name.lower().endswith((".html", ".htm")) or wm.daten[:200].lstrip().lower().startswith((b"<!doctype", b"<html")):
+            quellen.append(("HTML-Quelltext", wm.daten.decode("utf-8", "replace")))
+        if wm.daten[:5] == b"%PDF-":
+            quellen += injection.pdf_texte(wm.daten)
+        quellen.append(("übernommene Aussagen", "\n".join(a.text for a in aussagen)))
+        return quellen
 
     def _gutachten_parallel(self, aussagen, zuordnung: dict[str, set[str]], merkmale, vetos) -> dict[str, list[Befund]]:
         prov, modell = self.providers["gutachter"]
