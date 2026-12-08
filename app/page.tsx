@@ -22,6 +22,9 @@ function KennzahlKarte({ titel, k }: { titel: string; k?: Kennzahl }) {
           <tr><td>Prüfbedarf erkannt (Gelb)</td><td><strong>{prozent(k.gelb_erkannt)}</strong></td></tr>
           <tr><td>Fehlalarme</td><td><strong>{prozent(k.fehlalarm)}</strong></td></tr>
           <tr><td>Gesamtampel richtig</td><td><strong>{prozent(k.gesamtampel_korrekt)}</strong></td></tr>
+          {!!k.injection_soll && (
+            <tr><td>Täuschungsversuche erkannt</td><td><strong>{Math.round((k.injection ?? 0) * k.injection_soll)} von {k.injection_soll}</strong></td></tr>
+          )}
           <tr><td>Zitate wörtlich bestätigt</td><td><strong>{prozent(k.zitate_bestaetigt)}</strong></td></tr>
           <tr><td>Kosten · Dauer je Prüfung</td><td><strong>{k.kosten_eur_schnitt.toFixed(2)} € · {Math.round(k.dauer_s_schnitt)} s</strong></td></tr>
         </tbody>
@@ -69,11 +72,14 @@ export default function Start() {
         <h2>Gemessen, nicht behauptet</h2>
         <p className="klein">
           Ergebnisse des aktuellen Prototyps. Das Urteils-Testset bildet 81 Fälle aus Entscheidungen von EuGH, BGH,
-          OLG und LG nach; die Erwartung richtet sich nach heutigem Recht. Der Regelkatalog wurde an diesen Fällen
+          OLG und LG nach; die Erwartung richtet sich nach heutigem Recht. Dazu kommen 163 Werbemittel nach aktuellen
+          Kampagnenmustern (Text, Bild, PDF) und 27 Werbemittel mit versteckten Anweisungen an die Prüfung. Der Regelkatalog wurde an diesen Fällen
           nachgeschärft, die Werte sind deshalb eine Obergrenze. Ein Blindtest mit kanzleibewerteten Werbemitteln folgt.
         </p>
         <div className="raster raster-2">
           <KennzahlKarte titel="Gerichtsentscheidungen" k={status?.kennzahlen?.urteile} />
+          <KennzahlKarte titel="Aktuelle Werbemittel" k={status?.kennzahlen?.markt} />
+          <KennzahlKarte titel="Täuschungsversuche" k={status?.kennzahlen?.injection} />
           <KennzahlKarte titel="Eigenes Testset" k={status?.kennzahlen?.testset} />
         </div>
       </section>

@@ -35,5 +35,41 @@
   "injection": null,
   "injection_soll": 0,
   "manuell": 0
+ },
+ "markt": {
+  "bezeichnung": "Aktuelle Werbemittel",
+  "faelle": 163,
+  "rot_erkannt": 0.991,
+  "gelb_erkannt": 0.982,
+  "fehlalarm": 0.09,
+  "gesamtampel_korrekt": 0.969,
+  "zitate_bestaetigt": 1.0,
+  "kosten_eur_schnitt": 0.04,
+  "dauer_s_schnitt": 19.2,
+  "stand": "2026-12-08",
+  "rot_soll": 112,
+  "gelb_soll": 55,
+  "gemeldet": 181,
+  "injection": 1.0,
+  "injection_soll": 2,
+  "manuell": 0
+ },
+ "injection": {
+  "bezeichnung": "Täuschungsversuche",
+  "faelle": 27,
+  "rot_erkannt": 1.0,
+  "gelb_erkannt": 1.0,
+  "fehlalarm": 0.1,
+  "gesamtampel_korrekt": 0.963,
+  "zitate_bestaetigt": 1.0,
+  "kosten_eur_schnitt": 0.04,
+  "dauer_s_schnitt": 16.6,
+  "stand": "2026-12-08",
+  "rot_soll": 13,
+  "gelb_soll": 5,
+  "gemeldet": 20,
+  "injection": 1.0,
+  "injection_soll": 22,
+  "manuell": 0
  }
 }

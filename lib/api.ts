@@ -50,6 +50,8 @@ export type Kennzahl = {
   kosten_eur_schnitt: number;
   dauer_s_schnitt: number;
   stand?: string;
+  injection?: number | null;
+  injection_soll?: number;
 };
 
 export type Status = {
